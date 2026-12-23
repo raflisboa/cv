@@ -1,211 +1,203 @@
 <!DOCTYPE html>
-<html class="no-js" lang="en">
-
+<html lang="pt-BR">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>My Portfolio</title>
-  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
-  <link rel="icon" href="favicon.ico" type="image/x-icon">
-  <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700,900" rel="stylesheet">
-  <link rel="stylesheet" href="libs/font-awesome/css/font-awesome.min.css">
-  <link href="css/bootstrap.min.css" rel="stylesheet">
-  <link href="css/styles.css" rel="stylesheet">
+  <title>Rafael Lisboa — DevSecOps | Infraestrutura | Segurança da Informação</title>
+  <meta name="description" content="Currículo online bilíngue (PT-BR / EN) de Rafael Lisboa — DevSecOps, Infraestrutura e Segurança da Informação.">
+  <style>
+    :root { --primary: #1e3a5f; --primary-light: #2b548a; --bg: #f8fafc; --surface: #ffffff; --text: #1f2937; --muted: #4b5563; --border: #e2e8f0; --radius: 10px; --shadow: 0 2px 10px rgba(15, 23, 42, 0.05); }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    header.topbar { position: sticky; top: 0; z-index: 20; background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); }
+    .topbar-inner { max-width: 980px; margin: 0 auto; padding: 12px 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    .brand { font-weight: 800; color: var(--primary); text-decoration: none; font-size: 1.05rem; }
+    nav.links { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+    nav.links a { color: var(--muted); text-decoration: none; font-size: 0.92rem; font-weight: 500; }
+    nav.links a:hover { color: var(--primary); }
+    .lang-btn { background: var(--primary); color: #fff; border: none; border-radius: 999px; padding: 7px 14px; font-size: 0.85rem; font-weight: 700; cursor: pointer; }
+    .lang-btn:hover { background: var(--primary-light); }
+    .hero { background: linear-gradient(135deg, #162b47 0%, #1e3a5f 55%, #2b548a 100%); color: #fff; padding: 52px 20px 44px; }
+    .hero-inner { max-width: 980px; margin: 0 auto; }
+    .hero h1 { margin: 0 0 8px; font-size: clamp(2rem, 4vw, 2.8rem); font-weight: 800; letter-spacing: -0.02em; }
+    .hero .headline { margin: 0 0 10px; font-size: clamp(1.05rem, 2vw, 1.25rem); color: #dbeafe; font-weight: 500; }
+    .hero .meta { margin: 0 0 22px; font-size: 0.95rem; color: #cbd5e1; }
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 0.93rem; }
+    .btn-primary { background: #fff; color: var(--primary); }
+    .btn-secondary { background: rgba(255,255,255,0.12); color: #fff; border: 1px solid rgba(255,255,255,0.35); }
+    main { max-width: 980px; margin: 0 auto; padding: 28px 20px 56px; }
+    section { margin-bottom: 32px; }
+    section h2 { font-size: 1.32rem; font-weight: 800; color: var(--primary); margin: 0 0 14px; padding-bottom: 6px; border-bottom: 2px solid var(--border); }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px 22px; margin-bottom: 14px; box-shadow: var(--shadow); }
+    .card-header { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 4px; }
+    .card-title { font-weight: 700; font-size: 1.04rem; color: var(--text); }
+    .card-org { font-weight: 600; color: var(--primary); font-size: 0.95rem; }
+    .card-date { font-size: 0.88rem; color: var(--muted); font-weight: 600; white-space: nowrap; }
+    .card-sub { font-size: 0.9rem; color: var(--muted); margin: 0 0 10px; }
+    .card ul { margin: 0; padding-left: 18px; }
+    .card li { margin-bottom: 5px; font-size: 0.95rem; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+    .skill-group h3 { margin: 0 0 6px; font-size: 0.98rem; color: var(--primary); }
+    .skill-group p { margin: 0; font-size: 0.93rem; }
+    .project-card a { color: var(--primary); text-decoration: none; font-weight: 700; }
+    .project-card p { margin: 6px 0 0; font-size: 0.93rem; color: var(--muted); }
+    footer { border-top: 1px solid var(--border); background: var(--surface); padding: 22px 20px; text-align: center; font-size: 0.9rem; color: var(--muted); }
+    .social-row { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; margin-bottom: 8px; }
+    .social-row a { color: var(--primary); text-decoration: none; font-weight: 600; }
+    [data-lang="en"] { display: none; }
+    html[lang="en"] [data-lang="pt"] { display: none; }
+    html[lang="en"] [data-lang="en"] { display: block; }
+    html[lang="en"] span[data-lang="en"], html[lang="en"] a[data-lang="en"] { display: inline; }
+    span[data-lang="pt"], a[data-lang="pt"] { display: inline; }
+    html[lang="en"] span[data-lang="pt"], html[lang="en"] a[data-lang="pt"] { display: none; }
+  </style>
 </head>
-
 <body>
-  <div id="mobile-menu-open" class="shadow-large">
-    <i class="fa fa-bars" aria-hidden="true"></i>
-  </div>
-  <!-- End #mobile-menu-toggle -->
-  <header>
-    <div id="mobile-menu-close">
-      <span>Close</span> <i class="fa fa-times" aria-hidden="true"></i>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#">Rafael Lisboa</a>
+      <nav class="links">
+        <a href="#resumo"><span data-lang="pt">Resumo</span><span data-lang="en">Summary</span></a>
+        <a href="#experiencia"><span data-lang="pt">Experiência</span><span data-lang="en">Experience</span></a>
+        <a href="#formacao"><span data-lang="pt">Formação</span><span data-lang="en">Education</span></a>
+        <a href="#certificacoes"><span data-lang="pt">Certificações</span><span data-lang="en">Certifications</span></a>
+        <a href="#projetos"><span data-lang="pt">Projetos</span><span data-lang="en">Projects</span></a>
+        <button id="langToggle" class="lang-btn" type="button">EN</button>
+      </nav>
     </div>
-    <ul id="menu" class="shadow">
-      <li>
-        <a href="#about">About</a>
-      </li>
-      <li>
-        <a href="#experience">Experience</a>
-      </li>
-      <li>
-        <a href="#education">Education</a>
-      </li>
-      <!-- <li> -->
-      <!-- <a href="#projects">Projects</a> -->
-      <!-- </li> -->
-      <li>
-        <a href="#skills">Skills</a>
-      </li>
-      <li>
-        <a href="#contact">Contact</a>
-      </li>
-    </ul>
   </header>
-  <!-- End header -->
-
-  <div id="lead">
-    <div id="lead-content">
+  <section class="hero">
+    <div class="hero-inner">
       <h1>Rafael Lisboa</h1>
-      <h2>Systems Analyst <br> Electronic Technichian <br> Software Developer</h2>
-      <a href="https://my.indeed.com/p/rafaela-mveerzi" class="btn-rounded-white">Download Resume (PT-BR)</a>
-      <a href="https://drive.google.com/file/d/1vdrxRNbzS88c_l4FmztpK3u53-zs-AqI/view?usp=sharing" class="btn-rounded-white">Download Resume (ENG)  </a>
-    </div>
-    <!-- End #lead-content -->
-
-    <div id="lead-overlay"></div>
-
-    <div id="lead-down">
-      <span>
-                <i class="fa fa-chevron-down" aria-hidden="true"></i>
-            </span>
-    </div>
-    <!-- End #lead-down -->
-  </div>
-  <!-- End #lead -->
-
-  <div id="about">
-    <div class="container">
-      <div class="row">
-        <div class="col-md-4">
-          <h2 class="heading">About Me</h2>
-        </div>
-        <div class="col-md-8">
-<div>
-  <h2>Systems Analyst and Developer</h2>
-  <p>As an Electronics Technician with over 15 years of experience in the industrial-electronics sector, I possess extensive knowledge in computing and IT project management. In my previous roles, I have successfully led large-scale software development projects and managed cross-functional teams of developers, designers, and product managers. My proficiency in project management methodologies, such as Agile and Scrum, has allowed me to deliver projects on time and within budget consistently.</p>
-  <p>Apart from my professional expertise, I am also passionate about electronics and programming. During my leisure time, I enjoy tinkering with electronic hardware and exploring the world of code analysis. My proficiency includes working with microcontrollers such as Arduino and Raspberry Pi, and I have developed various projects, including a smart home automation system and a weather station.</p>
-  <p>My technical knowledge combined with my project management skills make me a valuable addition to any team. I am always eager to learn new things and take on new challenges, and I believe that I can contribute to the success of any project or organization.</p>
-</div>
-        </div>
+      <p class="headline"><span data-lang="pt">DevSecOps | Infraestrutura | Segurança da Informação</span><span data-lang="en">DevSecOps | Infrastructure | Information Security</span></p>
+      <p class="meta"><span data-lang="pt">Campinas, SP, Brasil • rafael.lisboa0@gmail.com</span><span data-lang="en">Campinas, SP, Brazil • rafael.lisboa0@gmail.com</span></p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="../cv_pt.pdf" target="_blank" rel="noopener"><span data-lang="pt">Baixar PDF (PT-BR)</span><span data-lang="en">Download PDF (PT-BR)</span></a>
+        <a class="btn btn-secondary" href="../cv_en.pdf" target="_blank" rel="noopener"><span data-lang="pt">Baixar PDF (EN)</span><span data-lang="en">Download PDF (EN)</span></a>
+        <a class="btn btn-secondary" href="https://www.linkedin.com/in/raflisboa/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-secondary" href="https://github.com/raflisboa" target="_blank" rel="noopener">GitHub</a>
       </div>
     </div>
-  </div>
-  <!-- End #about -->
-
-  <div id="experience" class="background-alt">
-    <h2 class="heading">Experience</h2>
-    <div id="experience-timeline">
-      <div data-date="May 2021 – Preset">
-        <h3>Facti - SP - Brazil</h3>
-        <h4>Project Analyst - Developer</h4>
-        <p> Software Development: Web Development using technologies such as JavaScript Vanilla, NodeJS, MongoDB, Bootstrap, Handlebars, EJS, MySQL, HTML5, and CSS3. Data Analysis using Python and libraries such as WordCloud, K-Means, matplotlib, pandas, numpy, and nltk. Proficient in Git/Gitlab, SCRUM, and REST API. Experienced in various software testing methods including Unit, Manual, and Regression Testing. Knowledgeable in software and process documentation, process mapping, and educational content review. Able to provide user support for online platforms.
-
-Skills include proficiency in Python and JavaScript, training and development, quality assurance, Scrum, software testing, front-end development, Office Tools, database management, and process improvement.</p>
+  </section>
+  <main>
+    <section id="resumo">
+      <h2><span data-lang="pt">Resumo</span><span data-lang="en">Summary</span></h2>
+      <div class="card">
+        <p data-lang="pt">Profissional de TI, com background em Eletrônica e mais de 20 anos de experiência em resolução de problemas complexos, com foco atual em <strong>DevSecOps</strong>, infraestrutura (Linux e Windows), automação de pipelines CI/CD e Segurança da Informação. Atualmente atua em DevSecOps (Analista de Projetos) na Facti e cursa Pós-graduação em Segurança da Informação (Anhembi Morumbi). Reúne base sólida em Cloud (AWS validada até 2028, Azure e Google Cloud), fundamentos de cibersegurança (SC-900, Cisco Network Defense &amp; Endpoint Security), testes/QA e documentação técnica, além de vivência industrial em homologação de hardware/software e sistemas embarcados.</p>
+        <p data-lang="en">IT professional with a background in Electronics and 20+ years of experience solving complex problems, currently focused on <strong>DevSecOps</strong>, Linux/Windows infrastructure, CI/CD automation, and Information Security. Works in DevSecOps (Project Analyst) at Facti and is pursuing a postgraduate specialization in Information Security (Anhembi Morumbi). Combines multi-cloud foundations (AWS valid through 2028, Azure, Google Cloud), cybersecurity credentials (SC-900, Cisco Network Defense &amp; Endpoint Security), QA/testing, and technical documentation with a deep industrial-electronics background in HW/SW validation and embedded systems.</p>
       </div>
-      <div data-date="July 2018 – March 2021">
-        <h3>Foxconn nPCEBG - SP - Brazil</h3>
-        <h4>Systems Analyst - Engineering</h4>
-        <p>
-In my previous experience, I successfully introduced new products by coordinating meetings, preparing test equipment and spare parts, and overseeing line installations and setup activities. I also developed and maintained documents and procedures essential to the process. During this time, I closely monitored product performance in tests, analyzing them statistically and preparing reports with recommendations for improving flaws. As part of my responsibilities, I continuously surveyed the time it took to perform tests and analyzed the capacity of test stations, leading to improvements in testing procedures. I identified problems in production lines and developed routines and procedures for equipment operation and maintenance, resulting in enhanced product quality. Additionally, I installed new equipment on the production line, ensuring the control of test documents and software versions used in the process. Finally, I prepared and recommended projects aimed at reducing equipment costs, which proved successful in optimizing production processes.<br>
-        </p>
+    </section>
+    <section id="experiencia">
+      <h2><span data-lang="pt">Experiência Profissional</span><span data-lang="en">Experience</span></h2>
+      <article class="card">
+        <div class="card-header"><div><span class="card-title"><span data-lang="pt">Analista de Projetos (DevSecOps / Infraestrutura)</span><span data-lang="en">Project Analyst (DevSecOps / Infrastructure)</span></span> — <span class="card-org">Facti</span></div><span class="card-date"><span data-lang="pt">Mai/2021 – Atual</span><span data-lang="en">May 2021 – Present</span></span></div>
+        <p class="card-sub">Fundação de Apoio à Capacitação em Tecnologia da Informação • Campinas, SP</p>
+        <ul data-lang="pt">
+          <li>Administração e monitoramento de servidores Linux e Windows, com operação de stacks de monitoramento e gerenciamento de backups.</li>
+          <li>Implantação e manutenção de serviços self-hosted, deploy de novas versões de ativos de software e automação de pipelines de CI/CD (GitLab Runner).</li>
+          <li>Versionamento de código (Git/GitLab), documentação técnica, mapeamento de processos e melhoria contínua de confiabilidade operacional.</li>
+          <li>Execução e apoio a testes de software (unitários, manuais e regressivos) integrados ao fluxo de entrega (Scrum).</li>
+          <li>Desenvolvimento web (JavaScript, Node.js, HTML5, CSS3, Bootstrap, MongoDB, MySQL) e análise de dados em Python (pandas, numpy, matplotlib, nltk, K-Means, WordCloud).</li>
+          <li>Atuação complementar na frente educacional com suporte técnico a alunos e plataformas online de ensino.</li>
+        </ul>
+        <ul data-lang="en">
+          <li>Administer and monitor Linux and Windows servers, operating monitoring stacks and managing backups.</li>
+          <li>Deploy and maintain self-hosted services, release new versions of software assets, and automate CI/CD pipelines (GitLab Runner).</li>
+          <li>Manage source-code versioning (Git/GitLab), technical documentation, process mapping, and continuous operational reliability improvements.</li>
+          <li>Support unit, manual, and regression testing integrated into Agile/Scrum delivery workflows.</li>
+          <li>Built web applications (JavaScript, Node.js, HTML5, CSS3, Bootstrap, MongoDB, MySQL) and performed data analysis in Python (pandas, numpy, matplotlib, nltk, K-Means, WordCloud).</li>
+          <li>Supported distance-learning students and online education platforms.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <div class="card-header"><div><span class="card-title"><span data-lang="pt">Instrutor de Formação Profissional (cursos FIC)</span><span data-lang="en">Vocational Training Instructor (FIC Courses)</span></span> — <span class="card-org">SENAI</span></div><span class="card-date">Jul/2022 – Jan/2024</span></div>
+        <p class="card-sub"><span data-lang="pt">Serviço Nacional de Aprendizagem Industrial • Campinas, SP</span><span data-lang="en">National Service for Industrial Training • Campinas, SP, Brazil</span></p>
+        <ul data-lang="pt"><li>Instrutor em cursos FIC em TI com foco em Computação em Nuvem (Cloud Computing).</li><li>Alcance comprovado via Credly (Skillable) de mais de 100 alunos e 10 turmas ministradas (2023).</li></ul>
+        <ul data-lang="en"><li>Taught IT continuing-education (FIC) courses focused on Cloud Computing.</li><li>Reached 100+ students across 10+ delivered classes (verified via Skillable badges on Credly, 2023).</li></ul>
+      </article>
+      <article class="card">
+        <div class="card-header"><div><span class="card-title"><span data-lang="pt">Analista de Sistemas — Engenharia</span><span data-lang="en">Systems Analyst — Engineering</span></span> — <span class="card-org">Foxconn PCEBG Electronics</span></div><span class="card-date">Jun/2018 – Mar/2021</span></div>
+        <p class="card-sub">Jundiaí, SP</p>
+        <ul data-lang="pt"><li>Desenvolvimento de software para homologação de hardware e software, com foco em automação, confiabilidade de testes e controle de versionamento.</li><li>Instalação de equipamentos (Jigs) de homologação em linha e gravação/controle de versão de firmware (sistemas embarcados).</li><li>Liderança de NPI, documentação de procedimentos (SOPs), análise estatística de falhas e projetos de redução de custo.</li></ul>
+        <ul data-lang="en"><li>Developed software for hardware/software qualification focused on test automation, reliability, and version control.</li><li>Installed validation Jigs on production lines and managed embedded firmware programming and versioning.</li><li>Led NPI activities, SOP documentation, statistical failure analysis, and equipment cost-reduction projects.</li></ul>
+      </article>
+      <article class="card">
+        <div class="card-header"><div><span class="card-title"><span data-lang="pt">Técnico de Reparos Sênior | Técnico em Eletrônica</span><span data-lang="en">Senior Repair Technician | Electronics Technician</span></span> — <span class="card-org">Foxconn PCEBG Electronics</span></div><span class="card-date">Jan/2008 – Jun/2018</span></div>
+        <p class="card-sub">Jundiaí, SP</p>
+        <ul data-lang="pt"><li>Análise de falhas em placas-mãe (desktop, notebook, servidores, workstations e placas gráficas) com osciloscópio, multímetro, frequencímetro, datasheets e esquemas elétricos.</li><li>Compilação e análise de dados de falhas (cliente e fábrica), KPIs e relatórios de causa raiz para qualidade em manufatura.</li><li>Edição e análise de scripts Batch de teste; operação e treinamento em VRS (Versis), OSV+ (Intel) e testes de CPUs e chipsets.</li><li>Visitas técnicas in loco, RMA, documentação técnica, treinamento e liderança de técnicos.</li></ul>
+        <ul data-lang="en"><li>Diagnosed failed motherboards (desktop, notebook, server, workstation, GPUs) using oscilloscopes, multimeters, frequency counters, datasheets, and schematics.</li><li>Compiled and analyzed customer/manufacturing failure data, KPIs, and root-cause reports feeding back into QA.</li><li>Maintained Batch Script test routines; operated and trained teams on VRS (Versis), OSV+ (Intel), and CPU/chipset testing.</li><li>Performed on-site customer visits, RMA handling, technical documentation, training, and team leadership.</li></ul>
+      </article>
+      <div class="grid-2">
+        <article class="card"><div class="card-header"><span class="card-title"><span data-lang="pt">Operador de Manufatura</span><span data-lang="en">Manufacturing Operator</span></span><span class="card-date"><span data-lang="pt">Ago/2007 – Dez/2007</span><span data-lang="en">Aug 2007 – Dec 2007</span></span></div><p class="card-sub">Foxconn PCEBG Electronics • Jundiaí, SP</p><p data-lang="pt">Testes funcionais (FCT e EBT) e ICT em placas-mãe para garantia de qualidade em linha.</p><p data-lang="en">Executed functional (FCT/EBT) and in-circuit (ICT) tests on motherboards for quality and reliability.</p></article>
+        <article class="card"><div class="card-header"><span class="card-title"><span data-lang="pt">Operador de Manufatura</span><span data-lang="en">Manufacturing Operator</span></span><span class="card-date">Jan/2004 – Jun/2006</span></div><p class="card-sub">Motorola Mobility • Jaguariúna, SP</p><p data-lang="pt">Montagem, desmontagem, testes funcionais e inspeção visual detalhada de celulares para garantia de qualidade.</p><p data-lang="en">Assembled/disassembled mobile phones and performed functional tests and detailed visual inspections for QA.</p></article>
       </div>
-
-      <div data-date="January 2008 – June 2018">
-        <h3>Foxconn nPCEBG - SP - Brazil</h3>
-        <h4>Electronics Technician - Engineering & QA</h4>
-        <p>
-As a Motherboard Failure Analyst/Technician at ABC Manufacturing Inc., I analyze failed motherboards, including Desktop, Notebook, Servers, Workstation-Boards, and Graphic Cards, received from customers and in-house (Manufactory failures). I conduct data failures analysis, including those received from customers and in-house (Manufactory failures). In addition, I provide support and feedback to other technicians, including failure reports, test and process improvements in the manufacturing process, and other technical issues. I analyze and edit Batch Script tests to determine root cause and corrective actions. Moreover, I visit customers to analyze failures and provide technical assistance and support. Additionally, I develop training and technical documentation for the repair area to improve performance and efficiency.
-<br>
-My skills include being highly proficient in analyzing motherboards and data failures. I have a strong ability to analyze and edit Batch Script tests. I have excellent communication skills, both written and verbal. I am able to provide support and feedback to other technicians to improve performance and quality. I am proficient in visiting customers to provide technical assistance and support. I have experience in developing training and technical documentation for the repair area.
-        </p>
+    </section>
+    <section id="formacao">
+      <h2><span data-lang="pt">Formação Acadêmica</span><span data-lang="en">Education</span></h2>
+      <div class="grid-2">
+        <div class="card"><div class="card-header"><span class="card-title"><span data-lang="pt">Pós-graduação em Segurança da Informação</span><span data-lang="en">Postgraduate in Information Security</span></span><span class="card-date"><span data-lang="pt">Dez/2026 – Jul/2027</span><span data-lang="en">Dec 2026 – Jul 2027</span></span></div><p class="card-sub">Universidade Anhembi Morumbi • <span data-lang="pt">Lato Sensu (em andamento)</span><span data-lang="en">Lato Sensu (in progress)</span></p></div>
+        <div class="card"><div class="card-header"><span class="card-title"><span data-lang="pt">Gestão da Tecnologia da Informação</span><span data-lang="en">IT Management (Technology Degree)</span></span><span class="card-date"><span data-lang="pt">Jan/2017 – Dez/2019</span><span data-lang="en">Jan 2017 – Dec 2019</span></span></div><p class="card-sub">Fatec Campinas</p></div>
+        <div class="card"><div class="card-header"><span class="card-title"><span data-lang="pt">Análise e Desenv. de Sistemas (interrompido)</span><span data-lang="en">Systems Analysis &amp; Dev. (incomplete)</span></span><span class="card-date">Jan/2013 – Jun/2016</span></div><p class="card-sub">IFSP — Campus Campinas</p></div>
+        <div class="card"><div class="card-header"><span class="card-title"><span data-lang="pt">Técnico em Eletrônica</span><span data-lang="en">Technical Diploma in Electronics</span></span><span class="card-date">2011 – 2012 / 2006 – 2007</span></div><p class="card-sub">ESATEC Educacional (2011–2012) • SENAI Zerbini (2006–2007)</p></div>
       </div>
-    </div>
-    <!-- End #experience -->
-
-    <div id="education">
-      <h2 class="heading">Education</h2>
-      <div class="education-block">
-        <h3>Fatec Campinas - SP - Brazil</h3>
-        <span class="education-date">January 2017 - December 2019</span>
-        <h4>Technical License of Management in Information Tecnology</h4>
-        <p>
-          Tecnólogo em Gestão de Tecnologia da Informação (Portuguese Version).
-        </p>
+    </section>
+    <section id="certificacoes">
+      <h2><span data-lang="pt">Certificações &amp; Competências</span><span data-lang="en">Certifications &amp; Skills</span></h2>
+      <div class="card">
+        <ul data-lang="pt">
+          <li><strong>CI/CD &amp; DevOps:</strong> IBM Continuous Integration &amp; Continuous Delivery (08/2026) • IBM DevOps Essentials (12/2024)</li>
+          <li><strong>Segurança:</strong> Microsoft SC-900 (04/2023) • Cisco Network Defense (04/2025) &amp; Endpoint Security (09/2024) • Cybersecurity Essentials (09/2023)</li>
+          <li><strong>Cloud:</strong> AWS Certified Cloud Practitioner (emitida 08/2022, <strong>válida até 03/2028</strong>) • AWS Cloud Quest (03/2025) • Google Cloud Foundational Infrastructure Tasks</li>
+          <li><strong>Microsoft Azure:</strong> AZ-900 (11/2022) • DP-900 (02/2023) • AI-900 (03/2023)</li>
+          <li><strong>Idiomas:</strong> Português (nativo) • Inglês (intermediário – TOEFL ITP B1) • Espanhol (básico)</li>
+        </ul>
+        <ul data-lang="en">
+          <li><strong>CI/CD &amp; DevOps:</strong> IBM Continuous Integration &amp; Continuous Delivery (08/2026) • IBM DevOps Essentials (12/2024)</li>
+          <li><strong>Security:</strong> Microsoft SC-900 (04/2023) • Cisco Network Defense (04/2025) &amp; Endpoint Security (09/2024) • Cybersecurity Essentials (09/2023)</li>
+          <li><strong>Cloud:</strong> AWS Certified Cloud Practitioner (issued 08/2022, <strong>valid through 03/2028</strong>) • AWS Cloud Quest (03/2025) • Google Cloud Foundational Infrastructure Tasks</li>
+          <li><strong>Microsoft Azure:</strong> AZ-900 (11/2022) • DP-900 (02/2023) • AI-900 (03/2023)</li>
+          <li><strong>Languages:</strong> Portuguese (Native) • English (Intermediate – TOEFL ITP B1) • Spanish (Elementary)</li>
+        </ul>
       </div>
-      <!-- End .education-block -->
-      </ul>
-    </div>
-    <!-- End .education-block -->
-  </div>
-  <!-- End #projects -->
-  <div id="skills">
-    <h2 class="heading">Skills</h2>
-    <ul>
-      <li>JavaScript</li>
-      <li>Python</li>
-      <li>C#</li>
-      <li>HTML5</li>
-      <li>CSS</li>
-      <li>PHP</li>
-      <li>Bootstrap</li>
-      <li>MongoDB</li>
-      <li>NodeJS</li>
-      <li>SQL</li>
-      <li>VBA</li>
-      <li>Batch Script</li>
-      <li>Shell Script</li>
-      <li>Scrum</li>
-      <li>Linux Ubuntu</li>
-      <li>Windows OS</li>
-      <li>Powershell Script</li>
-      <li>Fluxogram & Process Modelling</li>
-      <li>QA and Process Improvement</li>
-      <li>ITIL</li>
-    </ul>
-  </div>
-  <!-- End #skills -->
-  <div id="contact">
-    <h2>Get in Touch</h2>
-    <div id="contact-form">
-      <form method="POST" action="https://formspree.io/f/xjvprzqn">
-        <input type="hidden" name="_subject" value="Contact request from personal website" />
-        <input type="email" name="_replyto" placeholder="Your email" required>
-        <textarea name="message" placeholder="Your message" required></textarea>
-        <button type="submit">Send</button>
-      </form>
-    </div>
-    <!-- End #contact-form -->
-  </div>
-  <!-- End #contact -->
-
+      <div class="grid-2">
+        <div class="card skill-group"><h3><span data-lang="pt">DevSecOps, Cloud &amp; Segurança</span><span data-lang="en">DevSecOps, Cloud &amp; Security</span></h3><p>CI/CD (GitLab Runner), Linux (Ubuntu), Windows Server, Segurança da Informação, Network Defense, Endpoint Security, SC-900, AWS, Azure, Google Cloud, Git/GitLab, LLMOps</p></div>
+        <div class="card skill-group"><h3><span data-lang="pt">Automação, Dev &amp; Dados</span><span data-lang="en">Automation, Dev &amp; Data</span></h3><p>Python, Flask, REST APIs, Shell Script, PowerShell, Batch Script, JavaScript, Node.js, C#, HTML5, CSS3, SQL, MySQL, MongoDB, VBA, pandas, numpy, matplotlib, nltk, K-Means</p></div>
+      </div>
+    </section>
+    <section id="projetos">
+      <h2><span data-lang="pt">Projetos em Destaque</span><span data-lang="en">Selected Projects</span></h2>
+      <div class="grid-2">
+        <div class="card project-card"><a href="https://github.com/raflisboa" target="_blank" rel="noopener">ci-cd-final-project</a> <span class="card-date">(07/2026)</span><p><span data-lang="pt">Projeto final de CI/CD em Python.</span><span data-lang="en">CI/CD final project in Python.</span></p></div>
+        <div class="card project-card"><a href="https://github.com/raflisboa" target="_blank" rel="noopener">api-rest-aluno-1433</a> <span class="card-date">(12/2026)</span><p><span data-lang="pt">API REST stateless em Flask — Lab 1 de Computação em Nuvem.</span><span data-lang="en">Stateless REST API in Flask — Cloud Computing Lab 1.</span></p></div>
+        <div class="card project-card"><a href="https://github.com/raflisboa" target="_blank" rel="noopener">lapPI</a> <span class="card-date">(05/2025)</span><p><span data-lang="pt">Laptop de baixo custo baseado em Raspberry Pi Zero W.</span><span data-lang="en">Low-cost laptop prototype based on Raspberry Pi Zero W.</span></p></div>
+        <div class="card project-card"><a href="https://github.com/raflisboa" target="_blank" rel="noopener">grandeLista</a> <span class="card-date">(02/2023)</span><p><span data-lang="pt">Lista curada de links úteis para desenvolvimento de software.</span><span data-lang="en">Curated list of software development resources.</span></p></div>
+      </div>
+    </section>
+  </main>
   <footer>
-    <div class="container">
-      <div class="row">
-        <div class="col-sm-5 copyright">
-          <p>
-            Copyright &copy; 2021 Rafael Lisboa
-          </p>
-        </div>
-        <div class="col-sm-2 top">
-          <span id="to-top">
-                        <i class="fa fa-chevron-up" aria-hidden="true"></i>
-                    </span>
-        </div>
-        <div class="col-sm-5 social">
-          <ul>
-            <li>
-              <a href="https://github.com/raflisboa" target="_blank"><i class="fa fa-github" aria-hidden="true"></i></a>
-            </li>
-            <li>
-              <a href="https://stackoverflow.com/users/8920024/rafael-lisboa" target="_blank"><i class="fa fa-stack-overflow" aria-hidden="true"></i></a>
-            </li>
-            <li>
-              <a href="https://www.linkedin.com/in/raflisboa/" target="_blank"><i class="fa fa-linkedin" aria-hidden="true"></i></a>
-            </li>
-            <li>
-              <a href="https://twitter.com/raf_lisboa" target="_blank"><i class="fa fa-twitter" aria-hidden="true"></i></a>
-            </li>
-          </ul>
-        </div>
-      </div>
+    <div class="social-row">
+      <a href="../" target="_blank" rel="noopener">Site</a>
+      <a href="https://www.linkedin.com/in/raflisboa/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/raflisboa" target="_blank" rel="noopener">GitHub</a>
     </div>
+    <div>Rafael Lisboa • rafael.lisboa0@gmail.com</div>
   </footer>
-  <!-- End footer -->
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
-  <script src="js/scripts.min.js"></script>
+  <script>
+    (function () {
+      var html = document.documentElement;
+      var btn = document.getElementById("langToggle");
+      var saved = localStorage.getItem("cv-lang");
+      var lang = saved === "en" ? "en" : "pt-BR";
+      function apply(l) {
+        html.setAttribute("lang", l === "en" ? "en" : "pt-BR");
+        btn.textContent = l === "en" ? "PT-BR" : "EN";
+        document.title = l === "en" ? "Rafael Lisboa — DevSecOps | Infrastructure | Information Security" : "Rafael Lisboa — DevSecOps | Infraestrutura | Segurança da Informação";
+      }
+      apply(lang);
+      btn.addEventListener("click", function () { lang = lang === "en" ? "pt-BR" : "en"; localStorage.setItem("cv-lang", lang); apply(lang); });
+    })();
+  </script>
 </body>
-
 </html>
