@@ -1,196 +1,262 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html class="no-js" lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Rafael Lisboa — Currículo</title>
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+  <link rel="stylesheet" href="libs/font-awesome/css/font-awesome.min.css" />
+  <link href="css/bootstrap.min.css" rel="stylesheet" />
+  <link href="css/styles.css" rel="stylesheet" />
   <style>
-    :root {
-      --bg: #f8fafc;
-      --card: #ffffff;
-      --text: #0f172a;
-      --muted: #475569;
-      --border: #e2e8f0;
-      --accent: #0f4c81;
-      --accent-soft: #e0f2fe;
+    [data-lang="en"] { display: none; }
+    body.lang-en [data-lang="pt"] { display: none; }
+    body.lang-en [data-lang="en"] { display: block; }
+    body.lang-en span[data-lang="en"],
+    body.lang-en a[data-lang="en"] { display: inline; }
+    span[data-lang="pt"],
+    a[data-lang="pt"] { display: inline; }
+    body.lang-en span[data-lang="pt"],
+    body.lang-en a[data-lang="pt"] { display: none; }
+
+    #lead-content .lead-meta {
+      color: #fff;
+      font-size: 1em;
+      margin: 12px 0 22px 0;
     }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.55;
-      padding: 16px;
+    #lead-content .lead-meta a {
+      color: #fff;
+      text-decoration: underline;
     }
-    .container {
-      max-width: 860px;
-      margin: 0 auto;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 28px;
-      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
-    }
-    header {
+    #lead-content .lead-actions {
       display: flex;
       flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 16px;
-      border-bottom: 2px solid var(--border);
-      padding-bottom: 18px;
-      margin-bottom: 22px;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 16px;
     }
-    h1 {
-      margin: 0 0 4px 0;
-      font-size: 1.9rem;
-      color: var(--accent);
-      line-height: 1.2;
-    }
-    .headline {
-      margin: 0 0 8px 0;
-      font-size: 1rem;
-      font-weight: 600;
-      color: var(--text);
-    }
-    .meta {
+    #lead-content .btn-rounded-white {
       margin: 0;
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
-    .meta a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-    .meta a:hover { text-decoration: underline; }
-    .actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      align-items: center;
-    }
-    .btn {
-      display: inline-block;
-      padding: 8px 14px;
-      border-radius: 8px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      text-decoration: none;
       cursor: pointer;
-      border: 1px solid var(--accent);
-      background: var(--card);
-      color: var(--accent);
+      background: transparent;
     }
-    .btn.primary {
-      background: var(--accent);
-      color: #ffffff;
+    .entry-card {
+      background: #fff;
+      border: 1px solid #dcd9d9;
+      border-radius: 4px;
+      padding: 18px 20px;
+      margin-bottom: 20px;
+      text-align: left;
     }
-    .btn:hover { opacity: 0.9; }
-    section { margin-bottom: 24px; }
-    h2 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 4px;
-      margin: 0 0 12px 0;
-    }
-    .entry { margin-bottom: 16px; }
     .entry-header {
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
       align-items: baseline;
       gap: 4px 12px;
+      margin-bottom: 4px;
     }
-    .entry-title { font-weight: 700; color: var(--text); }
-    .entry-date { font-size: 0.85rem; color: var(--muted); white-space: nowrap; }
-    .entry-sub { font-size: 0.92rem; color: var(--muted); margin-bottom: 6px; }
+    .entry-title {
+      font-size: 1.2em;
+      font-weight: 500;
+      color: #374054;
+    }
+    .entry-date {
+      font-size: 0.9em;
+      color: #74808a;
+      white-space: nowrap;
+    }
+    .entry-sub {
+      font-size: 0.95em;
+      color: #74808a;
+      margin-bottom: 10px;
+    }
     .subsection {
-      margin: 8px 0 8px 0;
-      padding: 10px 12px;
-      background: #f8fafc;
-      border-left: 3px solid var(--border);
-      border-radius: 0 6px 6px 0;
+      margin: 10px 0;
+      padding: 10px 14px;
+      background: #f2f2f5;
+      border-left: 3px solid #dcd9d9;
     }
     .subsection.highlight {
       background: #f0f9ff;
-      border-left: 4px solid var(--accent);
+      border-left: 4px solid #3498db;
     }
     .subsection-title {
-      font-weight: 700;
-      font-size: 0.92rem;
-      color: var(--accent);
+      font-weight: 600;
+      color: #374054;
       margin-bottom: 4px;
     }
-    ul { margin: 4px 0 0 0; padding-left: 20px; }
-    li { margin-bottom: 4px; font-size: 0.94rem; }
-    .skills-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 8px;
-    }
-    .skill-row { font-size: 0.93rem; }
-    .skill-row strong { color: var(--text); }
-    .cert-list li { margin-bottom: 6px; }
-    [data-lang="en"] { display: none; }
-    body.lang-en [data-lang="pt"] { display: none; }
-    body.lang-en [data-lang="en"] { display: block; }
-    body.lang-en span[data-lang="en"], body.lang-en a[data-lang="en"] { display: inline; }
-    span[data-lang="pt"], a[data-lang="pt"] { display: inline; }
-    body.lang-en span[data-lang="pt"], body.lang-en a[data-lang="pt"] { display: none; }
-    footer {
-      border-top: 1px solid var(--border);
-      padding-top: 12px;
-      margin-top: 20px;
-      font-size: 0.82rem;
-      color: var(--muted);
+    #certifications {
+      padding: 50px 15px;
+      border-bottom: 1px solid #dcd9d9;
       text-align: center;
     }
+    #certifications h2 {
+      color: #374054;
+      margin-bottom: 30px;
+    }
+    .cert-list {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0;
+      list-style: none;
+      text-align: left;
+    }
+    .cert-list li {
+      background: #fff;
+      border: 1px solid #dcd9d9;
+      border-radius: 4px;
+      padding: 10px 14px;
+      margin-bottom: 10px;
+      color: #374054;
+      font-size: 0.95em;
+    }
+    .cert-list li.cert-highlight {
+      background: #f0f9ff;
+      border: 1px solid #3498db;
+      border-left: 5px solid #217dbb;
+      font-weight: 500;
+    }
+    .skills-categories {
+      max-width: 960px;
+      margin: 0 auto;
+      text-align: left;
+    }
+    .skill-category {
+      margin-bottom: 20px;
+    }
+    .skill-category h3 {
+      color: #374054;
+      font-size: 1.15em;
+      font-weight: 600;
+      margin: 0 0 8px 0;
+    }
+    .skill-category ul {
+      display: block;
+      margin: 0;
+      padding-left: 22px;
+      text-align: left;
+    }
+    .skill-category ul li {
+      display: list-item;
+      background: transparent;
+      color: #374054;
+      padding: 2px 0;
+      margin: 0 0 4px 0;
+      font-size: 0.95em;
+      cursor: default;
+    }
+    .lang-bar {
+      position: fixed;
+      top: 12px;
+      right: 12px;
+      z-index: 999;
+      display: flex;
+      gap: 8px;
+    }
+    .lang-bar button,
+    .lang-bar a {
+      background: #3498db;
+      color: #fff;
+      border: none;
+      border-radius: 4px;
+      padding: 6px 12px;
+      font-size: 0.85em;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .lang-bar button:hover,
+    .lang-bar a:hover {
+      background: #217dbb;
+      color: #fff;
+    }
+    .project-card {
+      max-width: 900px;
+      margin: 0 auto 20px auto;
+      padding: 16px 20px;
+      background: #fff;
+      border: 1px solid #dcd9d9;
+      border-radius: 4px;
+      text-align: left;
+    }
     @media (max-width: 600px) {
-      body { padding: 8px; }
-      .container { padding: 18px 14px; border-radius: 8px; }
-      h1 { font-size: 1.55rem; }
       .entry-header { flex-direction: column; }
       .entry-date { white-space: normal; }
     }
   </style>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <div>
-        <h1>Rafael Lisboa</h1>
-        <p class="headline">
-          <span data-lang="pt">DevSecOps | Infraestrutura | Segurança da Informação</span>
-          <span data-lang="en">DevSecOps | Infrastructure | Information Security</span>
-        </p>
-        <p class="meta">
-          <span data-lang="pt">Campinas, SP, Brasil</span>
-          <span data-lang="en">Campinas, SP, Brazil</span>
-          &middot; <a href="mailto:rafael.lisboa0@gmail.com">rafael.lisboa0@gmail.com</a>
-          &middot; <a href="../">raflisboa.github.io</a>
-          &middot; <a href="https://www.linkedin.com/in/raflisboa/" target="_blank" rel="noopener">LinkedIn</a>
-          &middot; <a href="https://github.com/raflisboa" target="_blank" rel="noopener">GitHub</a>
-        </p>
+  <div class="lang-bar">
+    <button id="langToggle" type="button" onclick="toggleLang()">English</button>
+    <a data-lang="pt" href="../cv_pt.pdf" target="_blank" rel="noopener">PDF PT-BR</a>
+    <a data-lang="en" href="../cv_en.pdf" target="_blank" rel="noopener">PDF EN</a>
+  </div>
+
+  <header>
+    <ul id="menu" class="shadow">
+      <li><a href="#about"><span data-lang="pt">Resumo</span><span data-lang="en">About</span></a></li>
+      <li><a href="#experience"><span data-lang="pt">Experiência</span><span data-lang="en">Experience</span></a></li>
+      <li><a href="#education"><span data-lang="pt">Formação</span><span data-lang="en">Education</span></a></li>
+      <li><a href="#certifications"><span data-lang="pt">Certificações</span><span data-lang="en">Certifications</span></a></li>
+      <li><a href="#skills"><span data-lang="pt">Competências</span><span data-lang="en">Skills</span></a></li>
+      <li><a href="#projects"><span data-lang="pt">Projetos</span><span data-lang="en">Projects</span></a></li>
+    </ul>
+  </header>
+
+  <div id="lead">
+    <div id="lead-content">
+      <h1>Rafael Lisboa</h1>
+      <h2>
+        <span data-lang="pt">DevSecOps | Infraestrutura | Segurança da Informação</span>
+        <span data-lang="en">DevSecOps | Infrastructure | Information Security</span>
+      </h2>
+      <p class="lead-meta">
+        <span data-lang="pt">Campinas, SP, Brasil</span>
+        <span data-lang="en">Campinas, SP, Brazil</span>
+        &middot; <a href="mailto:rafael.lisboa0@gmail.com">rafael.lisboa0@gmail.com</a>
+        &middot; <a href="../">raflisboa.github.io</a>
+        &middot; <a href="https://www.linkedin.com/in/raflisboa/" target="_blank" rel="noopener">LinkedIn</a>
+        &middot; <a href="https://github.com/raflisboa" target="_blank" rel="noopener">GitHub</a>
+      </p>
+      <div class="lead-actions">
+        <a class="btn-rounded-white" data-lang="pt" href="../cv_pt.pdf" target="_blank" rel="noopener">Baixar PDF (PT-BR)</a>
+        <a class="btn-rounded-white" data-lang="en" href="../cv_en.pdf" target="_blank" rel="noopener">Download PDF (EN)</a>
       </div>
-      <div class="actions">
-        <button id="langToggle" class="btn" type="button" onclick="toggleLang()">English</button>
-        <a class="btn primary" data-lang="pt" href="../cv_pt.pdf" target="_blank" rel="noopener">Baixar PDF (PT-BR)</a>
-        <a class="btn primary" data-lang="en" href="../cv_en.pdf" target="_blank" rel="noopener">Download PDF (EN)</a>
+    </div>
+    <div id="lead-overlay"></div>
+    <div id="lead-down">
+      <span><i class="fa fa-chevron-down" aria-hidden="true"></i></span>
+    </div>
+  </div>
+
+  <div id="about">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4">
+          <h2 class="heading">
+            <span data-lang="pt">Resumo</span>
+            <span data-lang="en">Summary</span>
+          </h2>
+        </div>
+        <div class="col-md-8">
+          <p data-lang="pt">Profissional de Tecnologia da Informação, com background em Eletrônica e mais de 20 anos de experiência em resolução de problemas complexos, com foco atual em <strong>DevSecOps</strong>, infraestrutura Linux e Windows, monitoramento contínuo de serviços e rotinas, automação de integração e entrega contínua e Segurança da Informação. Possui formações e certificações em nuvem pela <strong>Huawei ICT Academy</strong>, AWS, Microsoft Azure e Google Cloud. Atualmente atua como Analista de Projetos na Facti (com destaque em DevSecOps) e cursa Pós-graduação Lato Sensu em Segurança da Informação na Universidade Anhembi Morumbi.</p>
+          <p data-lang="en">Information Technology professional with a background in Electronics and over 20 years of experience solving complex problems, currently focused on <strong>DevSecOps</strong>, Linux and Windows infrastructure, continuous monitoring of services and routines, continuous integration and continuous delivery automation, and Information Security. Holds cloud training and certifications from <strong>Huawei ICT Academy</strong>, AWS, Microsoft Azure, and Google Cloud. Currently works as a Project Analyst at Facti (highlighting DevSecOps) and is pursuing a postgraduate specialization in Information Security at Universidade Anhembi Morumbi.</p>
+        </div>
       </div>
-    </header>
+    </div>
+  </div>
 
-    <div data-lang="pt">
-      <section>
-        <h2>Resumo</h2>
-        <p>Profissional de Tecnologia da Informação, com background em Eletrônica e mais de 20 anos de experiência em resolução de problemas complexos, com foco atual em <strong>DevSecOps</strong>, infraestrutura Linux e Windows, monitoramento contínuo de serviços e rotinas, automação de integração e entrega contínua e Segurança da Informação. Atualmente atua como Analista de Projetos na Facti (com destaque em DevSecOps) e cursa Pós-graduação Lato Sensu em Segurança da Informação na Universidade Anhembi Morumbi.</p>
-      </section>
-
-      <section>
-        <h2>Experiência Profissional</h2>
-
-        <div class="entry">
+  <div id="experience" class="background-alt">
+    <h2 class="heading">
+      <span data-lang="pt">Experiência Profissional</span>
+      <span data-lang="en">Experience</span>
+    </h2>
+    <div class="container" style="max-width: 960px;">
+      <div data-lang="pt">
+        <div class="entry-card">
           <div class="entry-header">
             <span class="entry-title">Facti – Fundação de Apoio à Capacitação em Tecnologia da Informação</span>
             <span class="entry-date">Maio 2021 – Presente</span>
@@ -228,7 +294,7 @@
           </div>
         </div>
 
-        <div class="entry">
+        <div class="entry-card">
           <div class="entry-header">
             <span class="entry-title">SENAI — Serviço Nacional de Aprendizagem Industrial</span>
             <span class="entry-date">Julho 2022 – Janeiro 2024</span>
@@ -240,7 +306,7 @@
           </ul>
         </div>
 
-        <div class="entry">
+        <div class="entry-card">
           <div class="entry-header">
             <span class="entry-title">Foxconn PCEBG Electronics</span>
             <span class="entry-date">Junho 2018 – Março 2021</span>
@@ -253,7 +319,7 @@
           </ul>
         </div>
 
-        <div class="entry">
+        <div class="entry-card">
           <div class="entry-header">
             <span class="entry-title">Foxconn PCEBG Electronics</span>
             <span class="entry-date">Janeiro 2008 – Junho 2018</span>
@@ -264,106 +330,10 @@
             <li>Edição de scripts Batch de teste, operação de ferramentas auxiliares (VRS, Versis e OSV+ Intel), documentação técnica e treinamento de técnicos em eletrônica.</li>
           </ul>
         </div>
-      </section>
+      </div>
 
-      <section>
-        <h2>Formação Acadêmica</h2>
-        <div class="entry">
-          <div class="entry-header">
-            <span class="entry-title">Universidade Anhembi Morumbi</span>
-            <span class="entry-date">Dezembro 2026 – Julho 2027</span>
-          </div>
-          <div class="entry-sub">Pós-graduação Lato Sensu (Especialização) em Segurança da Informação &middot; Em andamento</div>
-        </div>
-        <div class="entry">
-          <div class="entry-header">
-            <span class="entry-title">Fatec Campinas — Faculdade de Tecnologia de Campinas</span>
-            <span class="entry-date">Janeiro 2017 – Dezembro 2019</span>
-          </div>
-          <div class="entry-sub">Tecnólogo em Gestão da Tecnologia da Informação &middot; Campinas, SP, Brasil</div>
-          <ul>
-            <li>Trabalho de Conclusão de Curso: "Crowdfunding x Jogos Eletrônicos: uma análise do financiamento coletivo como alternativa econômica para os games no Brasil." Orientador: Pedro Domingos Antoniolli.</li>
-          </ul>
-        </div>
-        <div class="entry">
-          <div class="entry-header">
-            <span class="entry-title">Instituto Federal de São Paulo — IFSP (Campus Campinas)</span>
-            <span class="entry-date">Janeiro 2013 – Junho 2016</span>
-          </div>
-          <div class="entry-sub">Análise e Desenvolvimento de Sistemas (Superior incompleto / interrompido) &middot; Campinas, SP, Brasil</div>
-        </div>
-        <div class="entry">
-          <div class="entry-header">
-            <span class="entry-title">ESATEC Educacional</span>
-            <span class="entry-date">Janeiro 2011 – Dezembro 2012</span>
-          </div>
-          <div class="entry-sub">Técnico em Eletrônica (Nível Médio) &middot; Campinas, SP, Brasil</div>
-        </div>
-        <div class="entry">
-          <div class="entry-header">
-            <span class="entry-title">SENAI "Prof. Dr. Euryclides de Jesus Zerbini"</span>
-            <span class="entry-date">Janeiro 2006 – Dezembro 2007</span>
-          </div>
-          <div class="entry-sub">Técnico em Eletrônica — Sistema de Aquisição de Dados &middot; Campinas, SP, Brasil</div>
-        </div>
-      </section>
-
-      <section>
-        <h2>Certificações</h2>
-        <ul class="cert-list">
-          <li><strong>Continuous Integration &amp; Continuous Delivery (CI/CD)</strong> — IBM / Coursera (2026-08)</li>
-          <li><strong>DevOps Essentials</strong> — IBM / Coursera (2024-12)</li>
-          <li><strong>Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)</strong> — Microsoft (2023-04)</li>
-          <li><strong>Network Defense</strong> — Cisco Networking Academy (2025-04)</li>
-          <li><strong>Endpoint Security</strong> — Cisco Networking Academy (2024-09)</li>
-          <li><strong>Cybersecurity Essentials</strong> — Cisco Networking Academy (2023-09)</li>
-          <li><strong>AWS Certified Cloud Practitioner</strong> — Amazon Web Services (emitida em 2022-08, <strong>válida até 2028-03</strong>)</li>
-          <li><strong>AWS Cloud Quest: Cloud Practitioner</strong> — Amazon Web Services (2025-03)</li>
-          <li><strong>Microsoft Certified: Azure Fundamentals (AZ-900)</strong> — Microsoft (2022-11)</li>
-          <li><strong>Microsoft Certified: Azure Data Fundamentals (DP-900)</strong> — Microsoft (2023-02)</li>
-          <li><strong>Microsoft Certified: Azure AI Fundamentals (AI-900)</strong> — Microsoft (2023-03)</li>
-          <li><strong>Perform Foundational Infrastructure Tasks in Google Cloud</strong> — Google Cloud (LinkedIn)</li>
-        </ul>
-      </section>
-
-      <section>
-        <h2>Competências Técnicas</h2>
-        <div class="skills-grid">
-          <div class="skill-row"><strong>DevSecOps, Cloud e Segurança:</strong> Integração e Entrega Contínua (GitLab Runner), Linux (Ubuntu), Windows Server, Segurança da Informação, Atualização de Servidores, Stacks de Monitoramento, Backups, Serviços Auto-hospedados, Network Defense, Endpoint Security, SC-900, Amazon Web Services, Microsoft Azure, Google Cloud, Git/GitLab, LLMOps.</div>
-          <div class="skill-row"><strong>Automação, Desenvolvimento e Dados:</strong> Python, Flask, APIs REST, Shell Script, PowerShell, Batch Script, JavaScript, Node.js, C#, HTML5, CSS3, Bootstrap, SQL, MySQL, MongoDB, Visual Basic for Applications, pandas, numpy, matplotlib, nltk, K-Means, WordCloud.</div>
-          <div class="skill-row"><strong>Qualidade, Processos e Governança:</strong> Testes de Software (Unitário, Manual e Regressivo), Garantia da Qualidade, Documentação Técnica, Mapeamento de Processos, Scrum e Metodologias Ágeis, ITIL.</div>
-          <div class="skill-row"><strong>Eletrônica e Hardware:</strong> Homologação de Hardware e Software, Firmware e Sistemas Embarcados, Análise de Falhas em Placas-Mãe, Arduino, Raspberry Pi.</div>
-        </div>
-      </section>
-
-      <section>
-        <h2>Projetos em Destaque no GitHub</h2>
-        <ul>
-          <li><strong>raflisboa.github.io</strong> (2026-12) — Currículo unificado em YAML com geração automática de PDF via GitHub Actions e RenderCV.</li>
-          <li><strong>lapPI</strong> (2025-05) — Laptop de baixo custo baseado em Raspberry Pi Zero W.</li>
-        </ul>
-      </section>
-
-      <section>
-        <h2>Idiomas</h2>
-        <ul>
-          <li><strong>Português:</strong> Nativo</li>
-          <li><strong>Inglês:</strong> Intermediário (TOEFL ITP B1)</li>
-          <li><strong>Espanhol:</strong> Básico</li>
-        </ul>
-      </section>
-    </div>
-
-    <div data-lang="en">
-      <section>
-        <h2>Summary</h2>
-        <p>Information Technology professional with a background in Electronics and over 20 years of experience solving complex problems, currently focused on <strong>DevSecOps</strong>, Linux and Windows infrastructure, continuous monitoring of services and routines, continuous integration and continuous delivery automation, and Information Security. Currently works as a Project Analyst at Facti (highlighting DevSecOps) and is pursuing a postgraduate specialization in Information Security at Universidade Anhembi Morumbi.</p>
-      </section>
-
-      <section>
-        <h2>Experience</h2>
-
-        <div class="entry">
+      <div data-lang="en">
+        <div class="entry-card">
           <div class="entry-header">
             <span class="entry-title">Facti – Fundação de Apoio à Capacitação em Tecnologia da Informação</span>
             <span class="entry-date">May 2021 – Present</span>
@@ -401,7 +371,7 @@
           </div>
         </div>
 
-        <div class="entry">
+        <div class="entry-card">
           <div class="entry-header">
             <span class="entry-title">SENAI — National Service for Industrial Training</span>
             <span class="entry-date">July 2022 – January 2024</span>
@@ -413,7 +383,7 @@
           </ul>
         </div>
 
-        <div class="entry">
+        <div class="entry-card">
           <div class="entry-header">
             <span class="entry-title">Foxconn PCEBG Electronics</span>
             <span class="entry-date">June 2018 – March 2021</span>
@@ -426,7 +396,7 @@
           </ul>
         </div>
 
-        <div class="entry">
+        <div class="entry-card">
           <div class="entry-header">
             <span class="entry-title">Foxconn PCEBG Electronics</span>
             <span class="entry-date">January 2008 – June 2018</span>
@@ -437,107 +407,270 @@
             <li>Edited Batch test scripts, operated analysis tools (VRS, Versis, and OSV+ Intel), maintained technical documentation, and trained electronics technicians.</li>
           </ul>
         </div>
-      </section>
+      </div>
+    </div>
+  </div>
 
-      <section>
-        <h2>Education</h2>
-        <div class="entry">
-          <div class="entry-header">
-            <span class="entry-title">Universidade Anhembi Morumbi</span>
-            <span class="entry-date">December 2026 – July 2027</span>
-          </div>
-          <div class="entry-sub">Postgraduate Specialization (Lato Sensu) in Information Security &middot; In progress</div>
-        </div>
-        <div class="entry">
-          <div class="entry-header">
-            <span class="entry-title">Fatec Campinas</span>
-            <span class="entry-date">January 2017 – December 2019</span>
-          </div>
-          <div class="entry-sub">Technologist Degree in Information Technology Management &middot; Campinas, SP, Brazil</div>
+  <div id="education">
+    <h2 class="heading">
+      <span data-lang="pt">Formação Acadêmica</span>
+      <span data-lang="en">Education</span>
+    </h2>
+    <div data-lang="pt">
+      <div class="education-block">
+        <h3>Universidade Anhembi Morumbi</h3>
+        <span class="education-date">Dezembro 2026 – Julho 2027</span>
+        <h4>Pós-graduação Lato Sensu (Especialização) em Segurança da Informação &middot; Em andamento</h4>
+      </div>
+      <div class="education-block">
+        <h3>Fatec Campinas — Faculdade de Tecnologia de Campinas</h3>
+        <span class="education-date">Janeiro 2017 – Dezembro 2019</span>
+        <h4>Tecnólogo em Gestão da Tecnologia da Informação &middot; Campinas, SP, Brasil</h4>
+        <ul>
+          <li>Trabalho de Conclusão de Curso: "Crowdfunding x Jogos Eletrônicos: uma análise do financiamento coletivo como alternativa econômica para os games no Brasil." Orientador: Pedro Domingos Antoniolli.</li>
+        </ul>
+      </div>
+      <div class="education-block">
+        <h3>Instituto Federal de São Paulo — IFSP (Campus Campinas)</h3>
+        <span class="education-date">Janeiro 2013 – Junho 2016</span>
+        <h4>Análise e Desenvolvimento de Sistemas (Superior incompleto / interrompido) &middot; Campinas, SP, Brasil</h4>
+      </div>
+      <div class="education-block">
+        <h3>ESATEC Educacional</h3>
+        <span class="education-date">Janeiro 2011 – Dezembro 2012</span>
+        <h4>Técnico em Eletrônica (Nível Médio) &middot; Campinas, SP, Brasil</h4>
+      </div>
+      <div class="education-block">
+        <h3>SENAI "Prof. Dr. Euryclides de Jesus Zerbini"</h3>
+        <span class="education-date">Janeiro 2006 – Dezembro 2007</span>
+        <h4>Técnico em Eletrônica — Sistema de Aquisição de Dados &middot; Campinas, SP, Brasil</h4>
+      </div>
+    </div>
+    <div data-lang="en">
+      <div class="education-block">
+        <h3>Universidade Anhembi Morumbi</h3>
+        <span class="education-date">December 2026 – July 2027</span>
+        <h4>Postgraduate Specialization (Lato Sensu) in Information Security &middot; In progress</h4>
+      </div>
+      <div class="education-block">
+        <h3>Fatec Campinas</h3>
+        <span class="education-date">January 2017 – December 2019</span>
+        <h4>Technologist Degree in Information Technology Management &middot; Campinas, SP, Brazil</h4>
+        <ul>
+          <li>Senior Thesis: "Crowdfunding x Electronic Games: an analysis of crowdfunding as an economic alternative for games in Brazil." Advisor: Pedro Domingos Antoniolli.</li>
+        </ul>
+      </div>
+      <div class="education-block">
+        <h3>Instituto Federal de São Paulo — IFSP (Campinas Campus)</h3>
+        <span class="education-date">January 2013 – June 2016</span>
+        <h4>Systems Analysis and Development (Undergraduate, incomplete / interrupted) &middot; Campinas, SP, Brazil</h4>
+      </div>
+      <div class="education-block">
+        <h3>ESATEC Educacional</h3>
+        <span class="education-date">January 2011 – December 2012</span>
+        <h4>Technical Diploma in Electronics &middot; Campinas, SP, Brazil</h4>
+      </div>
+      <div class="education-block">
+        <h3>SENAI "Prof. Dr. Euryclides de Jesus Zerbini"</h3>
+        <span class="education-date">January 2006 – December 2007</span>
+        <h4>Technical Diploma in Electronics — Data Acquisition Systems &middot; Campinas, SP, Brazil</h4>
+      </div>
+    </div>
+  </div>
+
+  <div id="certifications" class="background-alt">
+    <h2 class="heading">
+      <span data-lang="pt">Principais Certificações</span>
+      <span data-lang="en">Key Certifications</span>
+    </h2>
+    <ul class="cert-list" data-lang="pt">
+      <li class="cert-highlight"><strong>Destaque — Arquiteto de Soluções em Nuvem - Huawei ICT Academy</strong> — Instituto Federal de Educação, Ciência e Tecnologia de São Paulo (IFSP, Campus Bragança Paulista), curso de extensão de 40 horas (Julho de 2025, credencial: 2ccb58b)</li>
+      <li><strong>Continuous Integration &amp; Continuous Delivery (CI/CD)</strong> — IBM / Coursera (2026-08)</li>
+      <li><strong>DevOps Essentials</strong> — IBM / Coursera (2024-12)</li>
+      <li><strong>Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)</strong> — Microsoft (2023-04)</li>
+      <li><strong>Network Defense</strong> — Cisco Networking Academy (2025-04)</li>
+      <li><strong>Endpoint Security</strong> — Cisco Networking Academy (2024-09)</li>
+      <li><strong>Cybersecurity Essentials</strong> — Cisco Networking Academy (2023-09)</li>
+      <li><strong>AWS Certified Cloud Practitioner</strong> — Amazon Web Services (emitida em 2022-08, <strong>válida até 2028-03</strong>)</li>
+      <li><strong>AWS Cloud Quest: Cloud Practitioner</strong> — Amazon Web Services (2025-03)</li>
+      <li><strong>Microsoft Certified: Azure Fundamentals (AZ-900)</strong> — Microsoft (2022-11)</li>
+      <li><strong>Microsoft Certified: Azure Data Fundamentals (DP-900)</strong> — Microsoft (2023-02)</li>
+      <li><strong>Microsoft Certified: Azure AI Fundamentals (AI-900)</strong> — Microsoft (2023-03)</li>
+      <li><strong>Perform Foundational Infrastructure Tasks in Google Cloud</strong> — Google Cloud (LinkedIn)</li>
+    </ul>
+    <ul class="cert-list" data-lang="en">
+      <li class="cert-highlight"><strong>Highlight — Cloud Solutions Architect - Huawei ICT Academy</strong> — Instituto Federal de Educação, Ciência e Tecnologia de São Paulo (IFSP, Bragança Paulista Campus), 40-hour extension course (July 2025, credential ID: 2ccb58b)</li>
+      <li><strong>Continuous Integration &amp; Continuous Delivery (CI/CD)</strong> — IBM / Coursera (2026-08)</li>
+      <li><strong>DevOps Essentials</strong> — IBM / Coursera (2024-12)</li>
+      <li><strong>Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)</strong> — Microsoft (2023-04)</li>
+      <li><strong>Network Defense</strong> — Cisco Networking Academy (2025-04)</li>
+      <li><strong>Endpoint Security</strong> — Cisco Networking Academy (2024-09)</li>
+      <li><strong>Cybersecurity Essentials</strong> — Cisco Networking Academy (2023-09)</li>
+      <li><strong>AWS Certified Cloud Practitioner</strong> — Amazon Web Services (issued 2022-08, <strong>valid through 2028-03</strong>)</li>
+      <li><strong>AWS Cloud Quest: Cloud Practitioner</strong> — Amazon Web Services (2025-03)</li>
+      <li><strong>Microsoft Certified: Azure Fundamentals (AZ-900)</strong> — Microsoft (2022-11)</li>
+      <li><strong>Microsoft Certified: Azure Data Fundamentals (DP-900)</strong> — Microsoft (2023-02)</li>
+      <li><strong>Microsoft Certified: Azure AI Fundamentals (AI-900)</strong> — Microsoft (2023-03)</li>
+      <li><strong>Perform Foundational Infrastructure Tasks in Google Cloud</strong> — Google Cloud (LinkedIn)</li>
+    </ul>
+  </div>
+
+  <div id="skills">
+    <h2 class="heading">
+      <span data-lang="pt">Competências Técnicas</span>
+      <span data-lang="en">Technical Skills</span>
+    </h2>
+    <div class="skills-categories" data-lang="pt">
+      <div class="skill-category">
+        <h3>DevSecOps, Cloud e Segurança</h3>
+        <ul>
+          <li>Integração e Entrega Contínua (GitLab Runner)</li>
+          <li>Linux (Ubuntu) e Windows Server</li>
+          <li>Segurança da Informação e Atualização de Servidores</li>
+          <li>Stacks de Monitoramento, Backups e Serviços Auto-hospedados</li>
+          <li>Network Defense, Endpoint Security e SC-900</li>
+          <li>Huawei Cloud, Amazon Web Services, Microsoft Azure e Google Cloud</li>
+          <li>Git/GitLab e LLMOps</li>
+        </ul>
+      </div>
+      <div class="skill-category">
+        <h3>Automação, Desenvolvimento e Dados</h3>
+        <ul>
+          <li>Python, Flask e APIs REST</li>
+          <li>Shell Script, PowerShell e Batch Script</li>
+          <li>JavaScript, Node.js, C#, HTML5, CSS3 e Bootstrap</li>
+          <li>SQL, MySQL, MongoDB e Visual Basic for Applications</li>
+          <li>pandas, numpy, matplotlib, nltk, K-Means e WordCloud</li>
+        </ul>
+      </div>
+      <div class="skill-category">
+        <h3>Qualidade, Processos e Governança</h3>
+        <ul>
+          <li>Testes de Software (Unitário, Manual e Regressivo) e Garantia da Qualidade</li>
+          <li>Documentação Técnica e Mapeamento de Processos</li>
+          <li>Scrum, Metodologias Ágeis e ITIL</li>
+        </ul>
+      </div>
+      <div class="skill-category">
+        <h3>Eletrônica e Hardware</h3>
+        <ul>
+          <li>Homologação de Hardware e Software</li>
+          <li>Firmware e Sistemas Embarcados</li>
+          <li>Análise de Falhas em Placas-Mãe</li>
+          <li>Arduino e Raspberry Pi</li>
+        </ul>
+      </div>
+    </div>
+    <div class="skills-categories" data-lang="en">
+      <div class="skill-category">
+        <h3>DevSecOps, Cloud and Security</h3>
+        <ul>
+          <li>Continuous Integration and Continuous Delivery (GitLab Runner)</li>
+          <li>Linux (Ubuntu) and Windows Server</li>
+          <li>Information Security and Server Updates</li>
+          <li>Monitoring Stacks, Backups, and Self-hosted Services</li>
+          <li>Network Defense, Endpoint Security, and SC-900</li>
+          <li>Huawei Cloud, Amazon Web Services, Microsoft Azure, and Google Cloud</li>
+          <li>Git/GitLab and LLMOps</li>
+        </ul>
+      </div>
+      <div class="skill-category">
+        <h3>Automation, Development and Data</h3>
+        <ul>
+          <li>Python, Flask, and REST APIs</li>
+          <li>Shell Script, PowerShell, and Batch Script</li>
+          <li>JavaScript, Node.js, C#, HTML5, CSS3, and Bootstrap</li>
+          <li>SQL, MySQL, MongoDB, and Visual Basic for Applications</li>
+          <li>pandas, numpy, matplotlib, nltk, K-Means, and WordCloud</li>
+        </ul>
+      </div>
+      <div class="skill-category">
+        <h3>Quality, Process and Governance</h3>
+        <ul>
+          <li>Software Testing (Unit, Manual, and Regression) and Quality Assurance</li>
+          <li>Technical Documentation and Flowcharting and Process Modeling</li>
+          <li>Scrum, Agile Methodologies, and ITIL</li>
+        </ul>
+      </div>
+      <div class="skill-category">
+        <h3>Electronics and Hardware</h3>
+        <ul>
+          <li>Hardware and Software Validation</li>
+          <li>Embedded Firmware</li>
+          <li>Motherboard Failure Analysis</li>
+          <li>Arduino and Raspberry Pi</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div id="projects" class="background-alt">
+    <h2 class="heading">
+      <span data-lang="pt">Projetos em Destaque no GitHub &amp; Idiomas</span>
+      <span data-lang="en">Selected GitHub Projects &amp; Languages</span>
+    </h2>
+    <div class="container" style="max-width: 960px;">
+      <div data-lang="pt">
+        <div class="project-card">
+          <h3>Projetos em Destaque no GitHub</h3>
           <ul>
-            <li>Senior Thesis: "Crowdfunding x Electronic Games: an analysis of crowdfunding as an economic alternative for games in Brazil." Advisor: Pedro Domingos Antoniolli.</li>
+            <li><strong>raflisboa.github.io</strong> (2026-12) — Currículo unificado em YAML com geração automática de PDF via GitHub Actions e RenderCV.</li>
+            <li><strong>lapPI</strong> (2025-05) — Laptop de baixo custo baseado em Raspberry Pi Zero W.</li>
           </ul>
         </div>
-        <div class="entry">
-          <div class="entry-header">
-            <span class="entry-title">Instituto Federal de São Paulo — IFSP (Campinas Campus)</span>
-            <span class="entry-date">January 2013 – June 2016</span>
-          </div>
-          <div class="entry-sub">Systems Analysis and Development (Undergraduate, incomplete / interrupted) &middot; Campinas, SP, Brazil</div>
+        <div class="project-card">
+          <h3>Idiomas</h3>
+          <ul>
+            <li><strong>Português:</strong> Nativo</li>
+            <li><strong>Inglês:</strong> Intermediário (TOEFL ITP B1)</li>
+            <li><strong>Espanhol:</strong> Básico</li>
+          </ul>
         </div>
-        <div class="entry">
-          <div class="entry-header">
-            <span class="entry-title">ESATEC Educacional</span>
-            <span class="entry-date">January 2011 – December 2012</span>
-          </div>
-          <div class="entry-sub">Technical Diploma in Electronics &middot; Campinas, SP, Brazil</div>
+      </div>
+      <div data-lang="en">
+        <div class="project-card">
+          <h3>Selected GitHub Projects</h3>
+          <ul>
+            <li><strong>raflisboa.github.io</strong> (2026-12) — Unified YAML curriculum vitae with automated PDF generation via GitHub Actions and RenderCV.</li>
+            <li><strong>lapPI</strong> (2025-05) — Low-cost laptop prototype based on Raspberry Pi Zero W.</li>
+          </ul>
         </div>
-        <div class="entry">
-          <div class="entry-header">
-            <span class="entry-title">SENAI "Prof. Dr. Euryclides de Jesus Zerbini"</span>
-            <span class="entry-date">January 2006 – December 2007</span>
-          </div>
-          <div class="entry-sub">Technical Diploma in Electronics — Data Acquisition Systems &middot; Campinas, SP, Brazil</div>
+        <div class="project-card">
+          <h3>Languages</h3>
+          <ul>
+            <li><strong>Portuguese:</strong> Native</li>
+            <li><strong>English:</strong> Intermediate (TOEFL ITP B1)</li>
+            <li><strong>Spanish:</strong> Elementary</li>
+          </ul>
         </div>
-      </section>
-
-      <section>
-        <h2>Certifications</h2>
-        <ul class="cert-list">
-          <li><strong>Continuous Integration &amp; Continuous Delivery (CI/CD)</strong> — IBM / Coursera (2026-08)</li>
-          <li><strong>DevOps Essentials</strong> — IBM / Coursera (2024-12)</li>
-          <li><strong>Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)</strong> — Microsoft (2023-04)</li>
-          <li><strong>Network Defense</strong> — Cisco Networking Academy (2025-04)</li>
-          <li><strong>Endpoint Security</strong> — Cisco Networking Academy (2024-09)</li>
-          <li><strong>Cybersecurity Essentials</strong> — Cisco Networking Academy (2023-09)</li>
-          <li><strong>AWS Certified Cloud Practitioner</strong> — Amazon Web Services (issued 2022-08, <strong>valid through 2028-03</strong>)</li>
-          <li><strong>AWS Cloud Quest: Cloud Practitioner</strong> — Amazon Web Services (2025-03)</li>
-          <li><strong>Microsoft Certified: Azure Fundamentals (AZ-900)</strong> — Microsoft (2022-11)</li>
-          <li><strong>Microsoft Certified: Azure Data Fundamentals (DP-900)</strong> — Microsoft (2023-02)</li>
-          <li><strong>Microsoft Certified: Azure AI Fundamentals (AI-900)</strong> — Microsoft (2023-03)</li>
-          <li><strong>Perform Foundational Infrastructure Tasks in Google Cloud</strong> — Google Cloud (LinkedIn)</li>
-        </ul>
-      </section>
-
-      <section>
-        <h2>Skills</h2>
-        <div class="skills-grid">
-          <div class="skill-row"><strong>DevSecOps, Cloud and Security:</strong> Continuous Integration and Continuous Delivery (GitLab Runner), Linux (Ubuntu), Windows Server, Information Security, Server Updates, Monitoring Stacks, Backups, Self-hosted Services, Network Defense, Endpoint Security, SC-900, Amazon Web Services, Microsoft Azure, Google Cloud, Git/GitLab, LLMOps.</div>
-          <div class="skill-row"><strong>Automation, Development and Data:</strong> Python, Flask, REST APIs, Shell Script, PowerShell, Batch Script, JavaScript, Node.js, C#, HTML5, CSS3, Bootstrap, SQL, MySQL, MongoDB, Visual Basic for Applications, pandas, numpy, matplotlib, nltk, K-Means, WordCloud.</div>
-          <div class="skill-row"><strong>Quality, Process and Governance:</strong> Software Testing (Unit, Manual, and Regression), Quality Assurance, Technical Documentation, Flowcharting and Process Modeling, Scrum and Agile Methodologies, ITIL.</div>
-          <div class="skill-row"><strong>Electronics and Hardware:</strong> Hardware and Software Validation, Embedded Firmware, Motherboard Failure Analysis, Arduino, Raspberry Pi.</div>
-        </div>
-      </section>
-
-      <section>
-        <h2>Selected GitHub Projects</h2>
-        <ul>
-          <li><strong>raflisboa.github.io</strong> (2026-12) — Unified YAML curriculum vitae with automated PDF generation via GitHub Actions and RenderCV.</li>
-          <li><strong>lapPI</strong> (2025-05) — Low-cost laptop prototype based on Raspberry Pi Zero W.</li>
-        </ul>
-      </section>
-
-      <section>
-        <h2>Languages</h2>
-        <ul>
-          <li><strong>Portuguese:</strong> Native</li>
-          <li><strong>English:</strong> Intermediate (TOEFL ITP B1)</li>
-          <li><strong>Spanish:</strong> Elementary</li>
-        </ul>
-      </section>
+      </div>
     </div>
-
-    <footer>
-      <span data-lang="pt">Atualizado automaticamente a partir da fonte única em YAML &middot; <a href="../cv_pt.pdf">PDF PT-BR</a> &middot; <a href="../cv_en.pdf">PDF EN</a></span>
-      <span data-lang="en">Maintained from the unified YAML source &middot; <a href="../cv_pt.pdf">PDF PT-BR</a> &middot; <a href="../cv_en.pdf">PDF EN</a></span>
-    </footer>
   </div>
+
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-8 copyright">
+          <p data-lang="pt">Atualizado automaticamente a partir da fonte única em YAML &middot; <a href="../cv_pt.pdf">PDF PT-BR</a> &middot; <a href="../cv_en.pdf">PDF EN</a></p>
+          <p data-lang="en">Maintained from the unified YAML source &middot; <a href="../cv_pt.pdf">PDF PT-BR</a> &middot; <a href="../cv_en.pdf">PDF EN</a></p>
+        </div>
+        <div class="col-sm-4 social">
+          <ul>
+            <li><a href="https://github.com/raflisboa" target="_blank" rel="noopener"><i class="fa fa-github" aria-hidden="true"></i></a></li>
+            <li><a href="https://www.linkedin.com/in/raflisboa/" target="_blank" rel="noopener"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
+            <li><a href="mailto:rafael.lisboa0@gmail.com"><i class="fa fa-envelope" aria-hidden="true"></i></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
 
   <script>
     function toggleLang() {
-      const isEn = document.body.classList.toggle('lang-en');
+      var isEn = document.body.classList.toggle('lang-en');
       document.documentElement.lang = isEn ? 'en' : 'pt-BR';
-      document.getElementById('langToggle').textContent = isEn ? 'Português' : 'English';
+      var btn = document.getElementById('langToggle');
+      if (btn) btn.textContent = isEn ? 'Português' : 'English';
     }
   </script>
 </body>
