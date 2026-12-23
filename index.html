@@ -14,7 +14,7 @@
     html, body, h1, h2, h3, h4, h5, h6, p, li, span, a, button, input, textarea, .facti-sub, .cert-highlight, .cv-list-card, .skill-group, .project-card-simple {
       font-family: 'Lato', sans-serif;
     }
-    
+
     [data-lang="en"] { display: none; }
     body.lang-en [data-lang="pt"] { display: none; }
     body.lang-en [data-lang="en"] { display: block; }
@@ -148,7 +148,7 @@
       background: transparent;
       color: #374054;
       padding: 2px 0;
-      margin: 0 0 4px 0;
+      margin: 0 0 6px 0;
       font-size: 0.95em;
       cursor: default;
     }
@@ -186,6 +186,21 @@
       border-radius: 4px;
       text-align: left;
     }
+    @media (max-width: 768px) {
+      #lead {
+        height: auto;
+        min-height: 340px;
+        padding: 84px 16px 40px 16px;
+      }
+      #about,
+      #experience,
+      #education,
+      #certifications,
+      #skills,
+      #projects {
+        padding: 32px 15px;
+      }
+    }
     @media (max-width: 600px) {
       .entry-header { flex-direction: column; }
       .entry-date { white-space: normal; }
@@ -195,8 +210,6 @@
 <body>
   <div class="lang-bar">
     <button id="langToggle" type="button" onclick="toggleLang()">English</button>
-    <a data-lang="pt" href="../cv_pt.pdf" target="_blank" rel="noopener">PDF PT-BR</a>
-    <a data-lang="en" href="../cv_en.pdf" target="_blank" rel="noopener">PDF EN</a>
   </div>
 
   <header>
@@ -246,8 +259,8 @@
           </h2>
         </div>
         <div class="col-md-8">
-          <p data-lang="pt">Profissional de Tecnologia da Informação, com background em Eletrônica e mais de 20 anos de experiência em resolução de problemas complexos, com foco atual em <strong>DevSecOps</strong>, infraestrutura Linux e Windows, monitoramento contínuo de serviços e rotinas, automação de integração e entrega contínua e Segurança da Informação. Possui formações e certificações em nuvem pela <strong>Huawei ICT Academy</strong>, AWS, Microsoft Azure e Google Cloud. Atualmente atua como Analista de Projetos na Facti (com destaque em DevSecOps) e cursa Pós-graduação Lato Sensu em Segurança da Informação na Universidade Anhembi Morumbi.</p>
-          <p data-lang="en">Information Technology professional with a background in Electronics and over 20 years of experience solving complex problems, currently focused on <strong>DevSecOps</strong>, Linux and Windows infrastructure, continuous monitoring of services and routines, continuous integration and continuous delivery automation, and Information Security. Holds cloud training and certifications from <strong>Huawei ICT Academy</strong>, AWS, Microsoft Azure, and Google Cloud. Currently works as a Project Analyst at Facti (highlighting DevSecOps) and is pursuing a postgraduate specialization in Information Security at Universidade Anhembi Morumbi.</p>
+          <p data-lang="pt">Profissional de Tecnologia da Informação, com background em Eletrônica e mais de 20 anos de experiência em resolução de problemas complexos, com foco atual em <strong>DevSecOps</strong>, infraestrutura Linux e Windows, monitoramento contínuo de serviços e rotinas, automação de integração e entrega contínua e Segurança da Informação. Possui formações e certificações em nuvem pela <strong>Huawei ICT Academy</strong>, AWS, Microsoft Azure e Google Cloud. Atualmente atua como Analista de Projetos na Facti (com foco em DevSecOps) e cursa Pós-graduação Lato Sensu em Segurança da Informação na Universidade Anhembi Morumbi.</p>
+          <p data-lang="en">Information Technology professional with a background in Electronics and over 20 years of experience solving complex problems, currently focused on <strong>DevSecOps</strong>, Linux and Windows infrastructure, continuous monitoring of services and routines, continuous integration and continuous delivery automation, and Information Security. Holds cloud training and certifications from <strong>Huawei ICT Academy</strong>, AWS, Microsoft Azure, and Google Cloud. Currently works as a Project Analyst at Facti (focused on DevSecOps) and is pursuing a postgraduate specialization in Information Security at Universidade Anhembi Morumbi.</p>
         </div>
       </div>
     </div>
@@ -268,11 +281,11 @@
           <div class="entry-sub">Analista de Projetos &middot; Campinas, SP, Brasil</div>
 
           <div class="subsection highlight">
-            <div class="subsection-title">DevSecOps (em destaque)</div>
+            <div class="subsection-title">DevSecOps</div>
             <ul>
-              <li>Administração e monitoramento contínuo de servidores Linux e Windows, serviços e rotinas operacionais, com operação de stacks de monitoramento e melhoria contínua de confiabilidade.</li>
+              <li>Administração de servidores Linux e Windows e monitoramento contínuo de serviços e rotinas com Prometheus e Grafana.</li>
               <li>Segurança da Informação com atualizações de componentes críticos do parque de servidores, manutenção preventiva e gerenciamento de backups.</li>
-              <li>Implantação e manutenção de serviços auto-hospedados (self-hosted), publicação de novas versões de ativos de software, versionamento de código-fonte (Git/GitLab) e automação de pipelines de integração e entrega contínua (CI/CD com GitLab Runner).</li>
+              <li>Implantação e manutenção de serviços auto-hospedados (incluindo Metabase para análise de dados), publicação de novas versões de ativos de software, versionamento de código-fonte (Git/GitLab) e automação de pipelines de integração e entrega contínua (CI/CD com GitLab Runner), com Nuclei, SonarQube e DefectDojo para análise de código e segurança, além do apoio de ferramentas de inteligência artificial (Claude Code, OpenAI Codex, Google Gemini e Antigravity).</li>
             </ul>
           </div>
 
@@ -291,9 +304,9 @@
           </div>
 
           <div class="subsection">
-            <div class="subsection-title">Atuação Pedagógica</div>
+            <div class="subsection-title">Atuação Pedagógica e Atendimento ao Usuário</div>
             <ul>
-              <li>Suporte técnico a alunos em cursos a distância e acompanhamento operacional de plataformas online de ensino.</li>
+              <li>Atendimento e suporte técnico ao usuário e a alunos em cursos a distância, além de acompanhamento operacional de plataformas online de ensino.</li>
             </ul>
           </div>
         </div>
@@ -345,11 +358,11 @@
           <div class="entry-sub">Project Analyst &middot; Campinas, SP, Brazil</div>
 
           <div class="subsection highlight">
-            <div class="subsection-title">DevSecOps (Highlight)</div>
+            <div class="subsection-title">DevSecOps</div>
             <ul>
-              <li>Administration and continuous monitoring of Linux and Windows servers, services, and operational routines, operating monitoring stacks and driving reliability improvements.</li>
+              <li>Administration of Linux and Windows servers and continuous monitoring of services and routines with Prometheus and Grafana.</li>
               <li>Information Security with updates of critical components across the server fleet, preventive maintenance, and backup management.</li>
-              <li>Deployment and maintenance of self-hosted services, release of new software asset versions, source-code versioning (Git/GitLab), and continuous integration and continuous delivery pipelines (GitLab Runner).</li>
+              <li>Deployment and maintenance of self-hosted services (including Metabase for data analysis), release of new software asset versions, source-code versioning (Git/GitLab), and continuous integration and continuous delivery pipelines (CI/CD with GitLab Runner), using Nuclei, SonarQube, and DefectDojo for code and security analysis, supported by artificial intelligence tools (Claude Code, OpenAI Codex, Google Gemini, and Antigravity).</li>
             </ul>
           </div>
 
@@ -368,9 +381,9 @@
           </div>
 
           <div class="subsection">
-            <div class="subsection-title">Pedagogical Support</div>
+            <div class="subsection-title">Pedagogical Support and User Support</div>
             <ul>
-              <li>Technical support for distance-learning students and operational support for online education platforms.</li>
+              <li>User and student technical support for distance-learning courses, as well as operational support for online education platforms.</li>
             </ul>
           </div>
         </div>
@@ -488,7 +501,7 @@
       <span data-lang="en">Key Certifications</span>
     </h2>
     <ul class="cert-list" data-lang="pt">
-      <li class="cert-highlight"><strong>Destaque — Arquiteto de Soluções em Nuvem - Huawei ICT Academy</strong> — Instituto Federal de Educação, Ciência e Tecnologia de São Paulo (IFSP, Campus Bragança Paulista), curso de extensão de 40 horas (Julho de 2025, credencial: 2ccb58b)</li>
+      <li class="cert-highlight"><strong>Arquiteto de Soluções em Nuvem - Huawei ICT Academy</strong> — Instituto Federal de Educação, Ciência e Tecnologia de São Paulo (IFSP, Campus Bragança Paulista), curso de extensão de 40 horas (Julho de 2025, credencial: 2ccb58b)</li>
       <li><strong>Continuous Integration &amp; Continuous Delivery (CI/CD)</strong> — IBM / Coursera (2026-08)</li>
       <li><strong>DevOps Essentials</strong> — IBM / Coursera (2024-12)</li>
       <li><strong>Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)</strong> — Microsoft (2023-04)</li>
@@ -503,7 +516,7 @@
       <li><strong>Perform Foundational Infrastructure Tasks in Google Cloud</strong> — Google Cloud (LinkedIn)</li>
     </ul>
     <ul class="cert-list" data-lang="en">
-      <li class="cert-highlight"><strong>Highlight — Cloud Solutions Architect - Huawei ICT Academy</strong> — Instituto Federal de Educação, Ciência e Tecnologia de São Paulo (IFSP, Bragança Paulista Campus), 40-hour extension course (July 2025, credential ID: 2ccb58b)</li>
+      <li class="cert-highlight"><strong>Cloud Solutions Architect - Huawei ICT Academy</strong> — Instituto Federal de Educação, Ciência e Tecnologia de São Paulo (IFSP, Bragança Paulista Campus), 40-hour extension course (July 2025, credential ID: 2ccb58b)</li>
       <li><strong>Continuous Integration &amp; Continuous Delivery (CI/CD)</strong> — IBM / Coursera (2026-08)</li>
       <li><strong>DevOps Essentials</strong> — IBM / Coursera (2024-12)</li>
       <li><strong>Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)</strong> — Microsoft (2023-04)</li>
@@ -526,83 +539,23 @@
     </h2>
     <div class="skills-categories" data-lang="pt">
       <div class="skill-category">
-        <h3>DevSecOps, Cloud e Segurança</h3>
         <ul>
-          <li>Integração e Entrega Contínua (GitLab Runner)</li>
-          <li>Linux (Ubuntu) e Windows Server</li>
-          <li>Segurança da Informação e Atualização de Servidores</li>
-          <li>Stacks de Monitoramento, Backups e Serviços Auto-hospedados</li>
-          <li>Network Defense, Endpoint Security e SC-900</li>
-          <li>Huawei Cloud, Amazon Web Services, Microsoft Azure e Google Cloud</li>
-          <li>Git/GitLab e LLMOps</li>
-        </ul>
-      </div>
-      <div class="skill-category">
-        <h3>Automação, Desenvolvimento e Dados</h3>
-        <ul>
-          <li>Python, Flask e APIs REST</li>
-          <li>Shell Script, PowerShell e Batch Script</li>
-          <li>JavaScript, Node.js, C#, HTML5, CSS3 e Bootstrap</li>
-          <li>SQL, MySQL, MongoDB e Visual Basic for Applications</li>
-          <li>pandas, numpy, matplotlib, nltk, K-Means e WordCloud</li>
-        </ul>
-      </div>
-      <div class="skill-category">
-        <h3>Qualidade, Processos e Governança</h3>
-        <ul>
-          <li>Testes de Software (Unitário, Manual e Regressivo) e Garantia da Qualidade</li>
-          <li>Documentação Técnica e Mapeamento de Processos</li>
-          <li>Scrum, Metodologias Ágeis e ITIL</li>
-        </ul>
-      </div>
-      <div class="skill-category">
-        <h3>Eletrônica e Hardware</h3>
-        <ul>
-          <li>Homologação de Hardware e Software</li>
-          <li>Firmware e Sistemas Embarcados</li>
-          <li>Análise de Falhas em Placas-Mãe</li>
-          <li>Arduino e Raspberry Pi</li>
+          <li><strong>DevSecOps, Monitoramento e Segurança:</strong> Prometheus, Grafana, Nuclei, SonarQube, DefectDojo, GitLab Runner (integração e entrega contínua), Linux (Ubuntu), Windows Server, atualizações críticas de servidores, gerenciamento de backups, serviços auto-hospedados, Network Defense, Endpoint Security e SC-900.</li>
+          <li><strong>Computação em Nuvem e Inteligência Artificial Aplicada:</strong> Huawei Cloud, Amazon Web Services, Microsoft Azure, Google Cloud, Claude Code, OpenAI Codex, Google Gemini, Antigravity e LLMOps.</li>
+          <li><strong>Desenvolvimento, Automação e Dados:</strong> Python, Flask, APIs REST, Shell Script, PowerShell, Batch Script, JavaScript, Node.js, C#, HTML5, CSS3, Bootstrap, SQL, MySQL, MongoDB, Visual Basic for Applications, Metabase (auto-hospedado) e análise de dados em Python (pandas, numpy, matplotlib, nltk, K-Means e WordCloud).</li>
+          <li><strong>Qualidade, Atendimento ao Usuário e Processos:</strong> Testes de software (unitário, manual e regressivo), Garantia da Qualidade, atendimento e suporte ao usuário, documentação técnica, mapeamento de processos, Scrum e ITIL.</li>
+          <li><strong>Eletrônica e Hardware:</strong> Homologação de hardware e software, firmware e sistemas embarcados, análise de falhas em placas-mãe, Arduino e Raspberry Pi.</li>
         </ul>
       </div>
     </div>
     <div class="skills-categories" data-lang="en">
       <div class="skill-category">
-        <h3>DevSecOps, Cloud and Security</h3>
         <ul>
-          <li>Continuous Integration and Continuous Delivery (GitLab Runner)</li>
-          <li>Linux (Ubuntu) and Windows Server</li>
-          <li>Information Security and Server Updates</li>
-          <li>Monitoring Stacks, Backups, and Self-hosted Services</li>
-          <li>Network Defense, Endpoint Security, and SC-900</li>
-          <li>Huawei Cloud, Amazon Web Services, Microsoft Azure, and Google Cloud</li>
-          <li>Git/GitLab and LLMOps</li>
-        </ul>
-      </div>
-      <div class="skill-category">
-        <h3>Automation, Development and Data</h3>
-        <ul>
-          <li>Python, Flask, and REST APIs</li>
-          <li>Shell Script, PowerShell, and Batch Script</li>
-          <li>JavaScript, Node.js, C#, HTML5, CSS3, and Bootstrap</li>
-          <li>SQL, MySQL, MongoDB, and Visual Basic for Applications</li>
-          <li>pandas, numpy, matplotlib, nltk, K-Means, and WordCloud</li>
-        </ul>
-      </div>
-      <div class="skill-category">
-        <h3>Quality, Process and Governance</h3>
-        <ul>
-          <li>Software Testing (Unit, Manual, and Regression) and Quality Assurance</li>
-          <li>Technical Documentation and Flowcharting and Process Modeling</li>
-          <li>Scrum, Agile Methodologies, and ITIL</li>
-        </ul>
-      </div>
-      <div class="skill-category">
-        <h3>Electronics and Hardware</h3>
-        <ul>
-          <li>Hardware and Software Validation</li>
-          <li>Embedded Firmware</li>
-          <li>Motherboard Failure Analysis</li>
-          <li>Arduino and Raspberry Pi</li>
+          <li><strong>DevSecOps, Monitoring and Security:</strong> Prometheus, Grafana, Nuclei, SonarQube, DefectDojo, GitLab Runner (continuous integration and continuous delivery), Linux (Ubuntu), Windows Server, critical server updates, backup management, self-hosted services, Network Defense, Endpoint Security, and SC-900.</li>
+          <li><strong>Cloud Computing and Applied Artificial Intelligence:</strong> Huawei Cloud, Amazon Web Services, Microsoft Azure, Google Cloud, Claude Code, OpenAI Codex, Google Gemini, Antigravity, and LLMOps.</li>
+          <li><strong>Development, Automation and Data:</strong> Python, Flask, REST APIs, Shell Script, PowerShell, Batch Script, JavaScript, Node.js, C#, HTML5, CSS3, Bootstrap, SQL, MySQL, MongoDB, Visual Basic for Applications, Metabase (self-hosted), and data analysis in Python (pandas, numpy, matplotlib, nltk, K-Means, and WordCloud).</li>
+          <li><strong>Quality, User Support and Processes:</strong> Software testing (unit, manual, and regression), Quality Assurance, user support, technical documentation, process mapping, Scrum, and ITIL.</li>
+          <li><strong>Electronics and Hardware:</strong> Hardware and software qualification, firmware and embedded systems, motherboard failure analysis, Arduino, and Raspberry Pi.</li>
         </ul>
       </div>
     </div>
