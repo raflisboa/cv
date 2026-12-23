@@ -138,7 +138,9 @@
       margin: 0 0 8px 0;
     }
     .skill-category ul {
-      display: block;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 4px 24px;
       margin: 0;
       padding-left: 22px;
       text-align: left;
@@ -204,6 +206,7 @@
     @media (max-width: 600px) {
       .entry-header { flex-direction: column; }
       .entry-date { white-space: normal; }
+      .skill-category ul { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -539,33 +542,167 @@
     </h2>
     <div class="skills-categories" data-lang="pt">
       <div class="skill-category">
+        <h3>DevSecOps, Monitoramento e Segurança</h3>
         <ul>
-          <li><strong>DevSecOps, Monitoramento e Segurança:</strong> Prometheus, Grafana, Nuclei, SonarQube, DefectDojo, GitLab Runner (integração e entrega contínua), Linux (Ubuntu), Windows Server, atualizações críticas de servidores, gerenciamento de backups, serviços auto-hospedados, Network Defense, Endpoint Security e SC-900.</li>
-          <li><strong>Computação em Nuvem e Inteligência Artificial Aplicada:</strong> Huawei Cloud, Amazon Web Services, Microsoft Azure, Google Cloud, Claude Code, OpenAI Codex, Google Gemini, Antigravity e LLMOps.</li>
-          <li><strong>Desenvolvimento, Automação e Dados:</strong> Python, Flask, APIs REST, Shell Script, PowerShell, Batch Script, JavaScript, Node.js, C#, HTML5, CSS3, Bootstrap, SQL, MySQL, MongoDB, Visual Basic for Applications, Metabase (auto-hospedado) e análise de dados em Python (pandas, numpy, matplotlib, nltk, K-Means e WordCloud).</li>
-          <li><strong>Qualidade, Atendimento ao Usuário e Processos:</strong> Testes de software (unitário, manual e regressivo), Garantia da Qualidade, atendimento e suporte ao usuário, documentação técnica, mapeamento de processos, Scrum e ITIL.</li>
-          <li><strong>Eletrônica e Hardware:</strong> Homologação de hardware e software, firmware e sistemas embarcados, análise de falhas em placas-mãe, Arduino e Raspberry Pi.</li>
+          <li>Prometheus</li>
+          <li>Grafana</li>
+          <li>Nuclei</li>
+          <li>SonarQube</li>
+          <li>DefectDojo</li>
+          <li>GitLab Runner (integração e entrega contínua)</li>
+          <li>Linux (Ubuntu)</li>
+          <li>Windows Server</li>
+          <li>Atualizações críticas de servidores</li>
+          <li>Gerenciamento de backups</li>
+          <li>Serviços auto-hospedados</li>
+          <li>Network Defense</li>
+          <li>Endpoint Security</li>
+          <li>SC-900</li>
+        </ul>
+      </div>
+      <div class="skill-category">
+        <h3>Computação em Nuvem e Inteligência Artificial Aplicada</h3>
+        <ul>
+          <li>Huawei Cloud</li>
+          <li>Amazon Web Services</li>
+          <li>Microsoft Azure</li>
+          <li>Google Cloud</li>
+          <li>Claude Code</li>
+          <li>OpenAI Codex</li>
+          <li>Google Gemini</li>
+          <li>Antigravity</li>
+          <li>LLMOps</li>
+        </ul>
+      </div>
+      <div class="skill-category">
+        <h3>Desenvolvimento, Automação e Dados</h3>
+        <ul>
+          <li>Python</li>
+          <li>Flask</li>
+          <li>APIs REST</li>
+          <li>Shell Script</li>
+          <li>PowerShell</li>
+          <li>Batch Script</li>
+          <li>JavaScript</li>
+          <li>Node.js</li>
+          <li>C#</li>
+          <li>HTML5</li>
+          <li>CSS3</li>
+          <li>Bootstrap</li>
+          <li>SQL</li>
+          <li>MySQL</li>
+          <li>MongoDB</li>
+          <li>Visual Basic for Applications</li>
+          <li>Metabase (auto-hospedado)</li>
+          <li>Análise de dados em Python (pandas, numpy, matplotlib, nltk, K-Means e WordCloud)</li>
+        </ul>
+      </div>
+      <div class="skill-category">
+        <h3>Qualidade, Atendimento ao Usuário e Processos</h3>
+        <ul>
+          <li>Testes de software (unitário, manual e regressivo)</li>
+          <li>Garantia da Qualidade</li>
+          <li>Atendimento e suporte ao usuário</li>
+          <li>Documentação técnica</li>
+          <li>Mapeamento de processos</li>
+          <li>Scrum</li>
+          <li>ITIL</li>
+        </ul>
+      </div>
+      <div class="skill-category">
+        <h3>Eletrônica e Hardware</h3>
+        <ul>
+          <li>Homologação de hardware e software</li>
+          <li>Firmware e sistemas embarcados</li>
+          <li>Análise de falhas em placas-mãe</li>
+          <li>Arduino</li>
+          <li>Raspberry Pi</li>
         </ul>
       </div>
     </div>
     <div class="skills-categories" data-lang="en">
       <div class="skill-category">
+        <h3>DevSecOps, Monitoring and Security</h3>
         <ul>
-          <li><strong>DevSecOps, Monitoring and Security:</strong> Prometheus, Grafana, Nuclei, SonarQube, DefectDojo, GitLab Runner (continuous integration and continuous delivery), Linux (Ubuntu), Windows Server, critical server updates, backup management, self-hosted services, Network Defense, Endpoint Security, and SC-900.</li>
-          <li><strong>Cloud Computing and Applied Artificial Intelligence:</strong> Huawei Cloud, Amazon Web Services, Microsoft Azure, Google Cloud, Claude Code, OpenAI Codex, Google Gemini, Antigravity, and LLMOps.</li>
-          <li><strong>Development, Automation and Data:</strong> Python, Flask, REST APIs, Shell Script, PowerShell, Batch Script, JavaScript, Node.js, C#, HTML5, CSS3, Bootstrap, SQL, MySQL, MongoDB, Visual Basic for Applications, Metabase (self-hosted), and data analysis in Python (pandas, numpy, matplotlib, nltk, K-Means, and WordCloud).</li>
-          <li><strong>Quality, User Support and Processes:</strong> Software testing (unit, manual, and regression), Quality Assurance, user support, technical documentation, process mapping, Scrum, and ITIL.</li>
-          <li><strong>Electronics and Hardware:</strong> Hardware and software qualification, firmware and embedded systems, motherboard failure analysis, Arduino, and Raspberry Pi.</li>
+          <li>Prometheus</li>
+          <li>Grafana</li>
+          <li>Nuclei</li>
+          <li>SonarQube</li>
+          <li>DefectDojo</li>
+          <li>GitLab Runner (continuous integration and continuous delivery)</li>
+          <li>Linux (Ubuntu)</li>
+          <li>Windows Server</li>
+          <li>Critical server updates</li>
+          <li>Backup management</li>
+          <li>Self-hosted services</li>
+          <li>Network Defense</li>
+          <li>Endpoint Security</li>
+          <li>SC-900</li>
+        </ul>
+      </div>
+      <div class="skill-category">
+        <h3>Cloud Computing and Applied Artificial Intelligence</h3>
+        <ul>
+          <li>Huawei Cloud</li>
+          <li>Amazon Web Services</li>
+          <li>Microsoft Azure</li>
+          <li>Google Cloud</li>
+          <li>Claude Code</li>
+          <li>OpenAI Codex</li>
+          <li>Google Gemini</li>
+          <li>Antigravity</li>
+          <li>LLMOps</li>
+        </ul>
+      </div>
+      <div class="skill-category">
+        <h3>Development, Automation and Data</h3>
+        <ul>
+          <li>Python</li>
+          <li>Flask</li>
+          <li>REST APIs</li>
+          <li>Shell Script</li>
+          <li>PowerShell</li>
+          <li>Batch Script</li>
+          <li>JavaScript</li>
+          <li>Node.js</li>
+          <li>C#</li>
+          <li>HTML5</li>
+          <li>CSS3</li>
+          <li>Bootstrap</li>
+          <li>SQL</li>
+          <li>MySQL</li>
+          <li>MongoDB</li>
+          <li>Visual Basic for Applications</li>
+          <li>Metabase (self-hosted)</li>
+          <li>Data analysis in Python (pandas, numpy, matplotlib, nltk, K-Means, and WordCloud)</li>
+        </ul>
+      </div>
+      <div class="skill-category">
+        <h3>Quality, User Support and Processes</h3>
+        <ul>
+          <li>Software testing (unit, manual, and regression)</li>
+          <li>Quality Assurance</li>
+          <li>User support</li>
+          <li>Technical documentation</li>
+          <li>Process mapping</li>
+          <li>Scrum</li>
+          <li>ITIL</li>
+        </ul>
+      </div>
+      <div class="skill-category">
+        <h3>Electronics and Hardware</h3>
+        <ul>
+          <li>Hardware and software qualification</li>
+          <li>Firmware and embedded systems</li>
+          <li>Motherboard failure analysis</li>
+          <li>Arduino</li>
+          <li>Raspberry Pi</li>
         </ul>
       </div>
     </div>
   </div>
 
   <div id="projects" class="background-alt">
-    <h2 class="heading">
-      <span data-lang="pt">Projetos em Destaque no GitHub &amp; Idiomas</span>
-      <span data-lang="en">Selected GitHub Projects &amp; Languages</span>
-    </h2>
     <div class="container" style="max-width: 960px;">
       <div data-lang="pt">
         <div class="project-card">
